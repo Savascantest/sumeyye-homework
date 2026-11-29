@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import {
   AlertTriangle, Archive, BookOpen, Check, CheckCircle2, ChevronDown, ChevronRight, CircleHelp,
   ClipboardCheck, ExternalLink, Glasses, GraduationCap, Headphones, Layers3, ListChecks, LoaderCircle, Puzzle,
-  RefreshCw, RotateCcw, Sparkles, Star, Trophy, Volume2,
+  Mail, RefreshCw, RotateCcw, Sparkles, Star, Trophy, Volume2,
 } from 'lucide-react';
 
 const nav = [
@@ -12,9 +12,10 @@ const nav = [
   ['sort', 'Eşleştir', Layers3],
   ['order', 'Sırala', Puzzle],
   ['quiz', 'Testler', ListChecks],
+  ['writing', 'Yaz', Mail],
   ['exam', 'Sınav', ClipboardCheck],
 ];
-const gameKey = { learn: 'learn', read: 'read', listen: 'listening', sort: 'sort', order: 'order', quiz: 'quizzes', exam: 'exam' };
+const gameKey = { learn: 'learn', read: 'read', listen: 'listening', sort: 'sort', order: 'order', quiz: 'quizzes', writing: 'writing', exam: 'exam' };
 
 const roleNames = {
   S: 'Özne', V: 'Fiil', O: 'Nesne', P: 'Yer', T: 'Zaman', BE: 'BE', AUX: 'Yardımcı Fiil', QW: 'Soru Kelimesi',
@@ -26,6 +27,7 @@ const roleNames = {
   IT: 'Genel it', GAP: 'Boşluk ipucu', WORD: 'Bağlama uygun kelime', USED: 'used to', BEUSED: 'be used to', GETUSED: 'get used to',
   IRREG: 'Düzensiz fiil', READ: 'Okuma ipucu',
   PERSON: 'Bir kişi', THING: 'Bir şey', NONE: 'Hiç kimse / hiçbir şey',
+  PASSIVE: 'Edilgen cümle', REASON: 'Sebep', REGRET: 'Üzüntü', CLOSING: 'Kapanış',
 };
 
 function MarkedText({ text }) {
@@ -118,6 +120,22 @@ function Quiz({ groups, onPoints }) {
   return <section className="quiz-player"><button className="text-button" onClick={()=>setGroup(null)}>← Test menüsü</button><div className="quiz-progress"><span style={{width:`${index/questions.length*100}%`}} /></div><p>Soru {index+1} / {questions.length}</p><h2>{q.prompt}</h2><div className="quiz-options">{q.options.map((x)=><button onClick={()=>pick(x)} className={choice===x?(correct?'right':'wrong'):choice!==null&&x===q.answer?'right':''} key={x}>{x}</button>)}</div>{choice!==null&&<><div className={`big-feedback ${correct?'good':'try'}`}>{correct?`Doğru! ${q.explanation}`:q.explanation}</div><button className="primary next" onClick={()=>{setIndex((x)=>x+1);setChoice(null)}}>Sonraki <ChevronRight size={17}/></button></>}</section>;
 }
 
+function WritingWorkshop({ data, homeworkId }) {
+  const key=`sumeyye-writing:${homeworkId}`; const [draft,setDraft]=useState({}); const [showModel,setShowModel]=useState(false);
+  useEffect(()=>{try{setDraft(JSON.parse(localStorage.getItem(key)||'{}'))}catch{setDraft({})}},[key]);
+  function update(id,value){setDraft((current)=>{const next={...current,[id]:value};localStorage.setItem(key,JSON.stringify(next));return next})}
+  const finalText=draft.final||''; const words=finalText.trim()?finalText.trim().split(/\s+/).length:0;
+  return <section className="writing-workshop">
+    <div className="topic-intro"><span className="level-pill">Writing workshop</span><h2>{data.title}</h2><p>{data.intro}</p></div>
+    <article className="writing-scenario"><Mail size={30}/><div><strong>Durum</strong><p>{data.scenario}</p></div></article>
+    <div className="writing-checklist">{data.checklist.map((item,index)=><span key={item}><CheckCircle2 size={17}/>{index+1}. {item}</span>)}</div>
+    <div className="writing-parts">{data.fields.map((field)=><label key={field.id}><strong>{field.label}</strong><small>{field.prompt}</small><textarea rows="3" value={draft[field.id]||''} onChange={(event)=>update(field.id,event.target.value)} placeholder={field.placeholder}/></label>)}</div>
+    <label className="final-letter"><strong>{data.finalPrompt}</strong><textarea rows="12" value={finalText} onChange={(event)=>update('final',event.target.value)} placeholder={data.finalPlaceholder}/><span>{words} kelime · Taslak bu tarayıcıda otomatik kaydedilir.</span></label>
+    <div className="action-row"><button className="secondary" onClick={()=>setShowModel((value)=>!value)}>{showModel?'Modeli gizle':'Model mektubu gör'}</button></div>
+    {showModel&&<article className="model-letter"><strong>{data.modelTitle}</strong>{data.model.map((paragraph)=><p key={paragraph}>{paragraph}</p>)}</article>}
+  </section>;
+}
+
 function ExamSimulation({ data, onPoints }) {
   const [formatId,setFormatId]=useState(data.formats[0]?.id); const [answers,setAnswers]=useState({}); const [checked,setChecked]=useState({}); const [awarded,setAwarded]=useState({});
   const format=data.formats.find((item)=>item.id===formatId)||data.formats[0];
@@ -168,13 +186,14 @@ export default function App(){
   const [index,setIndex]=useState(null),[hw,setHw]=useState(null),[tab,setTab]=useState('learn'),[score,setScore]=useState(0),[burst,setBurst]=useState(0),[error,setError]=useState('');
   const availableNav=useMemo(()=>{if(!hw)return[];const declared=new Set((hw.sections||nav.map(([id])=>({id}))).map((section)=>typeof section==='string'?section:section.id));return nav.filter(([id])=>declared.has(id)&&hw.game?.[gameKey[id]])},[hw]);
   useEffect(()=>{fetch(`${import.meta.env.BASE_URL}homeworks/index.json`).then((r)=>r.json()).then(setIndex).catch(()=>setError('Ödev listesi yüklenemedi.'))},[]);
+  useEffect(()=>{if(hw)document.title=`${hw.student||'Sümeyye'}'s English Homework`},[hw]);
   async function load(entry){try{const r=await fetch(`${import.meta.env.BASE_URL}homeworks/${entry.path}`);const data=await r.json();setHw(data);setTab('learn');setScore(JSON.parse(localStorage.getItem(storageKey(data))||'{}').score||0)}catch{setError('Bu ödev yüklenemedi.')}}
   useEffect(()=>{if(index?.lessons?.length)load(index.lessons[0])},[index]);
   function points(n){setScore((s)=>{const next=s+n;localStorage.setItem(storageKey(hw),JSON.stringify({score:next}));return next});setBurst((x)=>x+1);setTimeout(()=>setBurst(0),1500)}
   if(error)return <main className="state"><AlertTriangle/><h1>{error}</h1></main>;if(!hw)return <main className="state"><LoaderCircle className="spin"/><p>Ödev hazırlanıyor…</p></main>;
-  return <div className="page"><Confetti burst={burst}/><header className="game-header"><div className="identity"><span><GraduationCap size={27}/></span><div><h1>İngilizce Dilbilgisi Ustası</h1><p>Sümeyye · A1–A2</p></div></div><div className="score"><span><Star size={14}/> Puan</span><strong>{score}</strong></div></header>
+  return <div className="page"><Confetti burst={burst}/><header className="game-header"><div className="identity"><span><GraduationCap size={27}/></span><div><h1>İngilizce Dilbilgisi Ustası</h1><p>{hw.student||'Sümeyye'} · A1–A2</p></div></div><div className="score"><span><Star size={14}/> Puan</span><strong>{score}</strong></div></header>
     <HomeworkPicker lessons={index.lessons} activeId={hw.id} onSelect={load}/>
     <nav className="game-nav">{availableNav.map(([id,label,Icon],index)=><button className={tab===id?'active':''} key={id} onClick={()=>setTab(id)}><Icon size={18}/><span>{index+1}. {label}</span></button>)}</nav>
-    <main className="game-main"><div className="lesson-ribbon"><Sparkles size={18}/><span>{hw.dateLabel}</span><strong>{hw.title}</strong></div>{tab==='learn'&&<Learn data={hw.game.learn}/>} {tab==='read'&&<Reading data={hw.game.read} onPoints={points}/>} {tab==='listen'&&<Listening data={hw.game.listening} onPoints={points}/>} {tab==='sort'&&<SortGame items={hw.game.sort} onPoints={points}/>} {tab==='order'&&<OrderGame sentences={hw.game.order} onPoints={points}/>} {tab==='quiz'&&<Quiz groups={hw.game.quizzes} onPoints={points}/>} {tab==='exam'&&<ExamSimulation data={hw.game.exam} onPoints={points}/>}</main>
+    <main className="game-main"><div className="lesson-ribbon"><Sparkles size={18}/><span>{hw.dateLabel}</span><strong>{hw.title}</strong></div>{tab==='learn'&&<Learn data={hw.game.learn}/>} {tab==='read'&&<Reading data={hw.game.read} onPoints={points}/>} {tab==='listen'&&<Listening data={hw.game.listening} onPoints={points}/>} {tab==='sort'&&<SortGame items={hw.game.sort} onPoints={points}/>} {tab==='order'&&<OrderGame sentences={hw.game.order} onPoints={points}/>} {tab==='quiz'&&<Quiz groups={hw.game.quizzes} onPoints={points}/>} {tab==='writing'&&<WritingWorkshop data={hw.game.writing} homeworkId={hw.id}/>} {tab==='exam'&&<ExamSimulation data={hw.game.exam} onPoints={points}/>}</main>
     <footer><Volume2 size={15}/> Doğru cevaplarda ses ve puan kazanırsın. İlerlemen bu tarayıcıda saklanır.</footer></div>;
 }

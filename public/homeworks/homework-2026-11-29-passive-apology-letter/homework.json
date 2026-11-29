@@ -1,0 +1,295 @@
+{
+  "id": "homework-2026-11-29-passive-apology-letter",
+  "date": "2026-11-29",
+  "cycleDate": "2026-11-23",
+  "lessonDate": "2026-11-29",
+  "dateLabel": "29 Kasım 2026",
+  "student": "Miray",
+  "title": "Passive Voice ve Apology Letter",
+  "subtitle": "Edilgen cümleleri gerçek durumlarda kullan; açık, nazik ve düzenli bir özür mektubu yaz.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn", "read", "listen", "sort", "order", "quiz", "writing", "exam"],
+  "game": {
+    "learn": [
+      {
+        "id": "passive-in-context",
+        "shortTitle": "Passive voice",
+        "title": "Sonuca odaklan: be + V3",
+        "intro": "İşi yapan kişi bilinmiyorsa, önemli değilse veya sonuç daha önemliyse edilgen yapı kullanılır.",
+        "cards": [
+          {"title": "Present passive", "text": "Güncel durum ve rutin için am/is/are + V3 kullan.", "examples": ["The classroom is cleaned every evening.", "Extra time is given to some students."]},
+          {"title": "Past passive", "text": "Geçmişte tamamlanan sonuç için was/were + V3 kullan.", "examples": ["The workshop was cancelled yesterday.", "The invitations were sent on Friday."]},
+          {"title": "Modal passive", "text": "Kural, olasılık veya gereklilik için modal + be + V3 kullan.", "examples": ["The form must be signed today.", "The meeting can be moved online."]},
+          {"title": "By + yapan kişi", "text": "Yapan kişi önemliyse by ile ekle; önemli değilse cümleden çıkar.", "examples": ["The poster was designed by Leo.", "The door was locked at six."]},
+          {"title": "Özne–fiil uyumu", "text": "Tekil isimle is/was, çoğul isimle are/were kullan.", "examples": ["The message was delivered.", "The messages were delivered."]}
+        ]
+      },
+      {
+        "id": "apology-letter-map",
+        "shortTitle": "Apology letter",
+        "title": "Dört parçalı özür mektubu",
+        "intro": "Okuyucu ne olduğunu, neden olduğunu, gerçekten üzgün olduğunu ve bundan sonra ne yapacağını kolayca görmeli.",
+        "cards": [
+          {"title": "1. Greeting", "text": "Kişiye uygun, açık bir hitapla başla.", "examples": ["Dear Ms Carter,", "Hi Alex,"]},
+          {"title": "2. Reason", "text": "Katılamadığın olayı ve gerçek sebebi kısa biçimde açıkla.", "examples": ["I am sorry I missed the rehearsal.", "My family had an urgent appointment."]},
+          {"title": "3. Regret", "text": "Üzüntünü ve durumun etkisini anladığını göster.", "examples": ["I regret not telling you earlier.", "I know the team was waiting for me."]},
+          {"title": "4. Repair and closing", "text": "Telafi planı öner ve uygun bir kapanış kullan.", "examples": ["I can attend the extra practice on Tuesday.", "Best wishes, Deniz"]},
+          {"title": "Net ve nazik ol", "text": "Uzun bahaneler yerine gerekli ayrıntıyı ver; sözünü somut bir tarihle destekle.", "examples": ["I will bring the completed form on Monday.", "I hope you can forgive me."]}
+        ]
+      }
+    ],
+    "read": {
+      "title": "The Community Workshop Update",
+      "instructions": "Etkinliğin neden değiştiğini, katılımcılara nasıl haber verildiğini ve hangi çözümün sunulduğunu gösteren cümlelere dokun.",
+      "selectionExplanation": "Seçtiğin cümleler değişikliğin sebebini, iletişim adımlarını ve telafi planını açıkça gösteriyor.",
+      "tokens": [
+        {"id": "1", "text": "On Thursday morning, the youth centre prepared for a weekend photography workshop. ", "target": false},
+        {"id": "2", "text": "Twenty students were registered, and the equipment was placed in the main studio. ", "target": false},
+        {"id": "3", "text": "At noon, a water pipe was damaged in the room above the studio. ", "target": true},
+        {"id": "4", "text": "The studio was closed immediately because water was coming through the ceiling. ", "target": true},
+        {"id": "5", "text": "The centre manager, Ms Nolan, contacted every family by email and text message. ", "target": true},
+        {"id": "6", "text": "The messages explained that the workshop had been postponed, not cancelled. ", "target": true},
+        {"id": "7", "text": "Some students had already packed cameras and notebooks for the day. ", "target": false},
+        {"id": "8", "text": "A replacement room was found at the public library for the following Saturday. ", "target": true},
+        {"id": "9", "text": "The library room was smaller, so the students were divided into two groups. ", "target": true},
+        {"id": "10", "text": "Extra practice time was also offered to anyone who could not attend the new date. ", "target": true},
+        {"id": "11", "text": "By Friday evening, nineteen families had confirmed the new arrangement. ", "target": false},
+        {"id": "12", "text": "Ms Nolan thanked everyone for responding calmly and quickly. ", "target": false}
+      ],
+      "questions": [
+        {"id": "r1", "prompt": "Why was the studio closed?", "options": ["A damaged pipe caused water to enter", "The cameras were missing", "The library requested the room"], "answer": "A damaged pipe caused water to enter", "explanation": "The third and fourth sentences give the cause and the result."},
+        {"id": "r2", "prompt": "How were families informed?", "options": ["By email and text message", "Only by a poster", "During the next workshop"], "answer": "By email and text message", "explanation": "Ms Nolan used both forms of communication."},
+        {"id": "r3", "prompt": "Was the workshop cancelled permanently?", "options": ["No, it was postponed", "Yes, it ended", "The text does not say"], "answer": "No, it was postponed", "explanation": "The update clearly distinguishes postponed from cancelled."},
+        {"id": "r4", "prompt": "Where will the replacement workshop happen?", "options": ["At the public library", "In the damaged studio", "At a camera shop"], "answer": "At the public library", "explanation": "A replacement room was found there."},
+        {"id": "r5", "prompt": "What support was offered to students who could not attend?", "options": ["Extra practice time", "Free cameras", "A shorter course"], "answer": "Extra practice time", "explanation": "The tenth sentence states the support directly."}
+      ],
+      "extra": {
+        "title": "An Apology After the School Concert",
+        "instructions": "Uzun metni oku; sorumluluk, özür ve telafi planını gösteren ayrıntıları kullanarak cevapla.",
+        "paragraphs": [
+          "Deniz had promised to help at the school concert on Friday evening. She was responsible for checking the performers' names and placing the final programme on every seat. The programme was prepared on Thursday, and a reminder was sent to all volunteers. On Friday afternoon, however, Deniz's younger brother fell at home and hurt his arm. Their parents were still at work, so Deniz took him to a nearby clinic. In the rush, she forgot to contact Mr Harris, the concert organiser.",
+          "When Deniz reached home two hours later, she saw several missed messages. The concert had started without the printed programmes, and two other volunteers had been asked to complete her job quickly. Deniz felt terrible because the team had depended on her. She did not invent an excuse or blame anyone else. Instead, she wrote an apology that evening. She explained the emergency, admitted that a short message should have been sent, and thanked the volunteers who had covered her task.",
+          "Deniz also suggested a practical way to repair the situation. She offered to prepare the photographs and thank-you notes for the concert webpage on Saturday morning. Mr Harris replied that he understood the family emergency, but he appreciated her honest explanation most of all. The new task was completed on time, and the team used the experience to create an emergency contact list for future events. Deniz learned that a sincere apology includes both regret and a clear action, especially when other people have been affected."
+        ],
+        "questions": [
+          {"id": "er1", "prompt": "What job had Deniz promised to do?", "options": ["Check names and place programmes", "Perform the final song", "Repair the clinic"], "answer": "Check names and place programmes", "explanation": "The first paragraph lists both parts of her responsibility."},
+          {"id": "er2", "prompt": "Why did Deniz miss the concert?", "options": ["She took her injured brother to a clinic", "She forgot the date", "She was preparing photographs"], "answer": "She took her injured brother to a clinic", "explanation": "The family emergency explains her absence."},
+          {"id": "er3", "prompt": "What communication mistake did Deniz admit?", "options": ["She should have sent a short message", "She sent too many programmes", "She called the wrong clinic"], "answer": "She should have sent a short message", "explanation": "Her letter accepts responsibility for not informing Mr Harris."},
+          {"id": "er4", "prompt": "How did she offer to repair the situation?", "options": ["Prepare photographs and thank-you notes", "Cancel the next event", "Ask another student to apologise"], "answer": "Prepare photographs and thank-you notes", "explanation": "Her proposal is a specific action for Saturday morning."},
+          {"id": "er5", "prompt": "What lesson did the team apply to future events?", "options": ["They created an emergency contact list", "They stopped using volunteers", "They removed all programmes"], "answer": "They created an emergency contact list", "explanation": "The final paragraph describes this shared improvement."}
+        ]
+      }
+    },
+    "listening": {
+      "level": "A2",
+      "title": "Leaving a Message",
+      "source": "British Council LearnEnglish",
+      "resource": "Leaving a message",
+      "instructions": "İlk dinlemede aramanın amacını bul; ikinci dinlemede isim, telefon numarası, proje ve geri arama isteğini not et.",
+      "task": "Telefon görüşmesinde bırakılan mesajın dört temel ayrıntısını sırayla çıkar.",
+      "followUp": "Dinledikten sonra arayan kişi adına iki cümlelik nazik bir takip mesajı yaz.",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/listening/a2/leaving-message",
+      "questions": [
+        {"id": "l1", "prompt": "Why can't the caller speak to Maria immediately?", "options": ["She is on her lunch break", "She is travelling", "She has left the company"], "answer": "She is on her lunch break", "explanation": "Jane explains that Maria is out of the office for lunch."},
+        {"id": "l2", "prompt": "What does the caller ask Jane to do?", "options": ["Take a message", "Cancel a meeting", "Send a parcel"], "answer": "Take a message", "explanation": "The caller directly asks Jane to take a message."},
+        {"id": "l3", "prompt": "What is the message about?", "options": ["The PXO project figures", "A lunch order", "A photography class"], "answer": "The PXO project figures", "explanation": "The caller names the project and says he needs the new figures."},
+        {"id": "l4", "prompt": "What contact detail is corrected during the call?", "options": ["The phone number", "The office address", "The project name"], "answer": "The phone number", "explanation": "Jane first repeats the number incorrectly, and the caller corrects it."},
+        {"id": "l5", "prompt": "Why does the caller also give an email address?", "options": ["He may be in a meeting when Maria calls", "He has no phone", "Jane requests a document"], "answer": "He may be in a meeting when Maria calls", "explanation": "He gives another way to contact him in case he cannot answer."}
+      ]
+    },
+    "sort": [
+      {"text": "The classroom is cleaned every evening.", "type": "PASSIVE", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "Is cleaned is present passive: be + V3 describes the result, not the cleaner."},
+      {"text": "My brother was taken to the clinic.", "type": "PASSIVE", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "Was taken is past passive: was + V3 describes what happened to the brother."},
+      {"text": "I missed the rehearsal because of a family emergency.", "type": "REASON", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "This sentence gives the concrete reason for the absence."},
+      {"text": "I regret not telling you earlier.", "type": "REGRET", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "Regret clearly expresses sincere disappointment about the mistake."},
+      {"text": "Best wishes, Deniz", "type": "CLOSING", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "Best wishes plus the writer's name closes the letter politely."},
+      {"text": "The forms must be signed before Monday.", "type": "PASSIVE", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "Must be signed is modal passive: modal + be + V3."},
+      {"text": "I am sorry that the team had to wait.", "type": "REGRET", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "The writer recognises how the mistake affected the team."},
+      {"text": "I had to attend an urgent appointment.", "type": "REASON", "choices": ["PASSIVE", "REASON", "REGRET", "CLOSING"], "explanation": "This gives a brief, plausible explanation without unnecessary detail."}
+    ],
+    "order": [
+      {"parts": ["The workshop", "was postponed", "because the studio was unsafe"], "answer": "The workshop was postponed because the studio was unsafe", "hint": "Önce etkilenen etkinliği, sonra was + V3 yapısını yerleştir.", "explanation": "Was postponed is past passive; the workshop receives the action."},
+      {"parts": ["The invitations", "were sent", "on Friday morning"], "answer": "The invitations were sent on Friday morning", "hint": "Çoğul özneyle were kullan.", "explanation": "Plural invitations takes were + sent in the past passive."},
+      {"parts": ["Dear Mr Harris", "I am sorry", "I missed the rehearsal"], "answer": "Dear Mr Harris I am sorry I missed the rehearsal", "hint": "Hitap, özür ve kaçırılan etkinlik sırasını izle.", "explanation": "The opening names the reader and states the apology immediately."},
+      {"parts": ["My family", "had", "an urgent appointment"], "answer": "My family had an urgent appointment", "hint": "Sebebi kısa ve açık bir past simple cümleyle ver.", "explanation": "Had is past simple because the reason is a completed past event."},
+      {"parts": ["I regret", "not contacting you", "earlier"], "answer": "I regret not contacting you earlier", "hint": "Regret kelimesinden sonra not + -ing kullan.", "explanation": "Regret is followed here by not contacting to name the past mistake."},
+      {"parts": ["I can attend", "the extra practice", "on Tuesday"], "answer": "I can attend the extra practice on Tuesday", "hint": "Telafi planına açık bir gün ekle.", "explanation": "The concrete date makes the repair plan useful and believable."},
+      {"parts": ["I hope", "you can forgive me", "Best wishes"], "answer": "I hope you can forgive me Best wishes", "hint": "Affedilme isteğini kapanıştan önce getir.", "explanation": "The request comes before the polite closing phrase."}
+    ],
+    "quizzes": {
+      "1. Passive Voice in Context": [
+        {"id": "p1", "prompt": "The school sends the timetable every Friday. Choose the passive version.", "options": ["The timetable is sent every Friday.", "The timetable sent every Friday.", "The timetable is send every Friday."], "answer": "The timetable is sent every Friday.", "explanation": "A present routine uses is + past participle sent."},
+        {"id": "p2", "prompt": "The organisers cancelled the trip yesterday. Choose the passive version.", "options": ["The trip was cancelled yesterday.", "The trip is cancelled yesterday.", "The trip was cancel yesterday."], "answer": "The trip was cancelled yesterday.", "explanation": "A completed past event uses was + past participle cancelled."},
+        {"id": "p3", "prompt": "Which notice is correct for several forms?", "options": ["The forms must be signed today.", "The forms must signed today.", "The forms must be sign today."], "answer": "The forms must be signed today.", "explanation": "After must, passive voice uses be + past participle signed."},
+        {"id": "p4", "prompt": "The room is ready now. Which sentence explains the result?", "options": ["The room has been cleaned.", "The room has cleaned.", "The room was cleaning now."], "answer": "The room has been cleaned.", "explanation": "Has been cleaned is present perfect passive for a completed result that matters now."},
+        {"id": "p5", "prompt": "Choose the correct sentence about two messages.", "options": ["The messages were delivered at nine.", "The messages was delivered at nine.", "The messages were deliver at nine."], "answer": "The messages were delivered at nine.", "explanation": "Plural messages takes were + past participle delivered."},
+        {"id": "p6", "prompt": "The designer matters in this sentence. Which version includes the agent?", "options": ["The poster was designed by Ada.", "The poster designed with Ada.", "Ada was designed the poster."], "answer": "The poster was designed by Ada.", "explanation": "By introduces the person who performed the action."},
+        {"id": "p7", "prompt": "Which sentence focuses on the injured student, not the helper?", "options": ["The student was taken to the nurse.", "Someone took the student to the nurse.", "The student took the nurse."], "answer": "The student was taken to the nurse.", "explanation": "Was taken makes the affected student the focus."},
+        {"id": "p8", "prompt": "A repair is possible tomorrow. Which notice is correct?", "options": ["The window can be repaired tomorrow.", "The window can repaired tomorrow.", "The window can be repair tomorrow."], "answer": "The window can be repaired tomorrow.", "explanation": "Can + be + repaired forms the modal passive."}
+      ],
+      "2. Apology Letter Choices": [
+        {"id": "a1", "prompt": "You missed a team rehearsal. Which opening is clearest?", "options": ["Dear Ms Carter, I am sorry I missed Friday's rehearsal.", "Hey, stuff happened.", "Dear rehearsal, sorry maybe."], "answer": "Dear Ms Carter, I am sorry I missed Friday's rehearsal.", "explanation": "It uses an appropriate greeting and states the apology immediately."},
+        {"id": "a2", "prompt": "Which sentence gives a concise reason?", "options": ["My younger brother was taken to the clinic.", "There were many things and it was complicated.", "You know how life is."], "answer": "My younger brother was taken to the clinic.", "explanation": "It gives a specific, relevant reason without unnecessary detail."},
+        {"id": "a3", "prompt": "Which sentence accepts responsibility?", "options": ["I should have sent you a message earlier.", "Nobody told me to communicate.", "It was completely the team's fault."], "answer": "I should have sent you a message earlier.", "explanation": "Should have + V3 identifies the better past action the writer failed to take."},
+        {"id": "a4", "prompt": "Which sentence expresses regret naturally?", "options": ["I regret causing extra work for the team.", "I regret to caused work.", "I am regret extra work."], "answer": "I regret causing extra work for the team.", "explanation": "Regret + -ing naturally refers to a past action or result."},
+        {"id": "a5", "prompt": "Which repair plan is most useful?", "options": ["I can complete the missing notes by Tuesday evening.", "I will help sometime.", "Maybe something can happen."], "answer": "I can complete the missing notes by Tuesday evening.", "explanation": "A clear task and deadline make the promise practical."},
+        {"id": "a6", "prompt": "Which closing fits a polite letter to a teacher?", "options": ["Best wishes, Deniz", "Whatever, Deniz", "No more, Deniz"], "answer": "Best wishes, Deniz", "explanation": "Best wishes is a polite neutral closing."},
+        {"id": "a7", "prompt": "Which sentence shows awareness of the effect on others?", "options": ["I know the team had to finish my task.", "I missed it, but that is not important.", "The team should not care."], "answer": "I know the team had to finish my task.", "explanation": "It recognises the extra work caused by the absence."},
+        {"id": "a8", "prompt": "Which full sequence is logical?", "options": ["Greeting → reason → regret → repair plan → closing", "Closing → greeting → unrelated story", "Reason → signature → new greeting"], "answer": "Greeting → reason → regret → repair plan → closing", "explanation": "This order helps the reader understand the message and the solution."}
+      ],
+      "3. Review and Correction": [
+        {"id": "m1", "prompt": "Choose the correct update after a room problem.", "options": ["The class was moved to the library.", "The class moved was to library.", "The class was move to the library."], "answer": "The class was moved to the library.", "explanation": "Past passive uses was + past participle moved."},
+        {"id": "m2", "prompt": "Choose the correct sentence about completed invitations.", "options": ["The invitations have been printed.", "The invitations have printed.", "The invitations has been print."], "answer": "The invitations have been printed.", "explanation": "Plural invitations takes have been + past participle printed."},
+        {"id": "m3", "prompt": "Which apology avoids blaming the reader?", "options": ["I am sorry I did not contact you sooner.", "You should have guessed my problem.", "It is your fault I was absent."], "answer": "I am sorry I did not contact you sooner.", "explanation": "The writer accepts responsibility for the communication gap."},
+        {"id": "m4", "prompt": "Which passive question is correct?", "options": ["Was the meeting postponed?", "Did the meeting was postponed?", "Was postponed the meeting?"], "answer": "Was the meeting postponed?", "explanation": "A past passive question begins with was + subject + V3."},
+        {"id": "m5", "prompt": "Which sentence gives a believable future action?", "options": ["I will bring the completed form on Monday.", "I will fix everything forever.", "Maybe I do something one day."], "answer": "I will bring the completed form on Monday.", "explanation": "The action and date are both specific."},
+        {"id": "m6", "prompt": "The organiser discovers that the final email never left the system. Which update is correct?", "options": ["The final email was not sent.", "The final email did not sent.", "The final email was not send."], "answer": "The final email was not sent.", "explanation": "Past passive negative uses was not + past participle sent."},
+        {"id": "m7", "prompt": "Which sentence links the reason and apology naturally?", "options": ["Because my train was delayed, I missed the first activity, and I am sorry.", "My train delay because sorry activity.", "I am sorry because activity was train."], "answer": "Because my train was delayed, I missed the first activity, and I am sorry.", "explanation": "Because introduces the reason; the second clause states the result and regret."},
+        {"id": "m8", "prompt": "Which sentence correctly describes support for students?", "options": ["Extra time is given when it is needed.", "Extra time gives when needed.", "Extra time are gave when needed."], "answer": "Extra time is given when it is needed.", "explanation": "Singular time takes is + past participle given."}
+      ]
+    },
+    "writing": {
+      "title": "Write an Apology Letter",
+      "intro": "Önce dört parçayı ayrı ayrı planla; sonra bunları tek, akıcı bir mektupta birleştir.",
+      "scenario": "Geçen cuma okulundaki müzik kulübünün provasına katılamadın. Kardeşini acil bir doktor randevusuna götürdün ve kulüp lideri Ms Carter'a zamanında haber veremedin. Özür dile, sebebi açıkla, üzüntünü belirt ve salı günkü ek provaya katılmayı teklif et.",
+      "checklist": ["Greeting", "Reason", "Regret", "Repair plan and closing"],
+      "fields": [
+        {"id": "greeting", "label": "1. Greeting + apology", "prompt": "Okuyucuya hitap et ve kaçırdığın etkinliği hemen belirt.", "placeholder": "Dear Ms Carter, I am sorry ..."},
+        {"id": "reason", "label": "2. Reason", "prompt": "Kısa, gerçekçi ve gerekli ayrıntıyı ver.", "placeholder": "I could not attend because ..."},
+        {"id": "regret", "label": "3. Regret", "prompt": "Geç haber verdiğini kabul et ve etkisini anladığını göster.", "placeholder": "I regret ... I know the group ..."},
+        {"id": "repair", "label": "4. Repair + closing", "prompt": "Somut bir telafi planı ve uygun kapanış yaz.", "placeholder": "I can ... on Tuesday. Best wishes, ..."}
+      ],
+      "finalPrompt": "Mektubunun son hâli",
+      "finalPlaceholder": "Dear Ms Carter,\n\nI am sorry ...\n\nBest wishes,\n...",
+      "modelTitle": "Model letter",
+      "model": [
+        "Dear Ms Carter,",
+        "I am sorry I missed the music club rehearsal last Friday. My younger brother had an urgent doctor's appointment, and my parents could not take him. I also regret not sending you a message earlier. I know the group had to practise my part without me.",
+        "I can attend the extra rehearsal on Tuesday and arrive fifteen minutes early to prepare. I hope you can forgive me.",
+        "Best wishes,\nDeniz"
+      ]
+    },
+    "exam": {
+      "title": "Passive Voice and Apology Letter Exam",
+      "intro": "Bu prova uzun metinde kelime bulma, kanıtla cevaplama, edilgen fiil biçimleri, cümle eşleştirme ve hata düzeltmeyi gerçek iletişim durumlarında ölçer.",
+      "formats": [
+        {
+          "id": "highlighted-vocabulary",
+          "type": "written-answer",
+          "kicker": "Longer text · Five target words",
+          "title": "Vurgulanan kelimeyi anlamıyla eşleştir",
+          "instructions": "Metin önceki çalışmalardan daha uzundur; yine yalnızca beş sarı kelime vardır. Bağlamı kullanarak doğru kelimeyi her açıklamanın yanına yaz.",
+          "passage": [{"parts": [
+            {"text": "The Saturday science workshop was planned for the community centre, and forty students had registered. On Friday afternoon, however, the event was "}, {"text": "postponed", "highlight": true}, {"text": " after a heating problem was discovered. Every family was "}, {"text": "notified", "highlight": true}, {"text": " by email, but the organiser also called the students whose messages could not be delivered. A new "}, {"text": "venue", "highlight": true}, {"text": " was found at the public library for the following weekend. In her update, the organiser expressed her "}, {"text": "regret", "highlight": true}, {"text": " that several families had already changed their plans. She explained that safety had to come first and thanked everyone for being patient. The replacement room was smaller, so two shorter sessions were arranged instead of one large workshop. Families were asked to confirm which session they preferred. By Saturday evening, almost everyone had accepted the new "}, {"text": "arrangement", "highlight": true}, {"text": ", and extra support was offered to the three students who could not attend either time."}
+          ]}],
+          "items": [
+            {"id": "v1", "prompt": "delayed until a later time or date", "answer": "postponed", "explanation": "Postponed means the workshop will happen later rather than being permanently cancelled."},
+            {"id": "v2", "prompt": "officially informed about something", "answer": "notified", "explanation": "Notified shows that every family received the update."},
+            {"id": "v3", "prompt": "the place where an event happens", "answer": "venue", "explanation": "Venue refers to the replacement location at the library."},
+            {"id": "v4", "prompt": "a feeling of sadness about a situation", "answer": "regret", "explanation": "Regret describes the organiser's sincere disappointment."},
+            {"id": "v5", "prompt": "a plan or preparation agreed for an event", "answer": "arrangement", "explanation": "Arrangement refers to the two new library sessions."}
+          ]
+        },
+        {
+          "id": "open-reading",
+          "type": "open-ended",
+          "kicker": "Extended reading · Open response",
+          "title": "Uzun özür mektubunu kanıtla yorumla",
+          "instructions": "Bu metin ilk sınav metninden yaklaşık yüzde elli daha uzundur. Cevabını metindeki ayrıntıyla destekle; model cevap olası doğru cevaplardan biridir.",
+          "passage": [
+            "Dear Mr Bell,",
+            "I am writing to apologise for missing the volunteer training session. I had promised to help welcome new families at Saturday's sports day, so I understand why the training was important. The training explained how volunteers should greet visitors, answer questions and distribute maps safely. My grandmother became unwell, and I was asked to stay with her until my aunt arrived. I expected my aunt at one o'clock, but her train was delayed for more than two hours. Because I was worried, I did not send you a message.",
+            "I am especially sorry that my absence was not explained in time. The name cards and welcome maps were assigned to me, and another volunteer had to prepare them at short notice. I know this created extra work for the team. I should have borrowed a charger or asked my aunt to contact you.",
+            "I have read the training notes that were shared online, and I can attend the short repeat session on Friday at four o'clock. I will also arrive thirty minutes early on Saturday to arrange the welcome desk and check the maps. I hope you can forgive me, and I will make sure a message is sent immediately if an emergency happens again.",
+            "Best wishes,\nAda"
+          ],
+          "items": [
+            {"id": "o1", "prompt": "Why was the training important for Ada?", "answer": "She had promised to welcome new families at the sports day.", "explanation": "The first paragraph connects the training to her volunteer role."},
+            {"id": "o2", "prompt": "What unexpected delay kept Ada at home?", "answer": "Her aunt's train was delayed for more than two hours.", "explanation": "Ada expected relief at one o'clock, but the train delay changed the plan."},
+            {"id": "o3", "prompt": "How did Ada's absence affect the team?", "answer": "Another volunteer had to prepare the name cards and maps at short notice.", "explanation": "The second paragraph names the extra work caused by her absence."},
+            {"id": "o4", "prompt": "What two repair actions does Ada offer?", "answer": "She will attend Friday's repeat session and arrive early on Saturday.", "explanation": "Both actions have specific times and directly support the event."},
+            {"id": "o5", "prompt": "What communication lesson has Ada learned?", "answer": "She will send a message immediately if another emergency happens.", "explanation": "Her final promise addresses the main communication mistake."}
+          ]
+        },
+        {
+          "id": "passive-gaps",
+          "type": "written-answer",
+          "kicker": "Verb forms in context",
+          "title": "Fiilleri doğru passive biçimde yaz",
+          "instructions": "Parantezdeki fiili ve zaman ipucunu kullan. Yalnızca boşluğa gelecek yapıyı yaz.",
+          "items": [
+            {"id": "g1", "prompt": "The classroom ___ every evening. (clean)", "answer": "is cleaned", "explanation": "Every evening shows a present routine, so use is + cleaned."},
+            {"id": "g2", "prompt": "The workshop ___ yesterday because the room was unsafe. (postpone)", "answer": "was postponed", "explanation": "Yesterday requires past passive: was + postponed."},
+            {"id": "g3", "prompt": "The invitations ___ on Friday morning. (send)", "answer": "were sent", "explanation": "Plural invitations takes were + sent in the past passive."},
+            {"id": "g4", "prompt": "All forms must ___ before the trip. (sign)", "answer": "be signed", "explanation": "After must, passive voice uses be + past participle signed."},
+            {"id": "g5", "prompt": "A replacement room can ___ at the library. (book)", "answer": "be booked", "explanation": "After can, use be + past participle booked."},
+            {"id": "g6", "prompt": "The final email has already ___. (write)", "answer": "been written", "explanation": "Has already signals present perfect passive: has been + written."},
+            {"id": "g7", "prompt": "The maps ___ right now. (print)", "answer": "are being printed", "explanation": "Right now requires present continuous passive: are being + printed."},
+            {"id": "g8", "prompt": "The broken window ___ next Monday. (repair)", "answer": "will be repaired", "explanation": "Next Monday requires future passive: will be + repaired."}
+          ]
+        },
+        {
+          "id": "matching-halves",
+          "type": "match-halves",
+          "kicker": "Letter structure",
+          "title": "Mektup cümlelerinin iki yarısını eşleştir",
+          "instructions": "Anlamı doğal ve tek biçimde tamamlayan ikinci yarıyı seç.",
+          "options": [
+            {"id": "m-a", "text": "for missing Friday's rehearsal."},
+            {"id": "m-b", "text": "because my brother needed urgent care."},
+            {"id": "m-c", "text": "not contacting you before the session."},
+            {"id": "m-d", "text": "the team had to complete my task."},
+            {"id": "m-e", "text": "the extra practice on Tuesday."},
+            {"id": "m-f", "text": "Best wishes, Deniz"}
+          ],
+          "items": [
+            {"id": "m1", "prompt": "I am sorry", "answer": "m-a", "answerText": "for missing Friday's rehearsal.", "explanation": "Sorry for + -ing names the action being apologised for."},
+            {"id": "m2", "prompt": "I could not attend", "answer": "m-b", "answerText": "because my brother needed urgent care.", "explanation": "Because introduces the concrete reason."},
+            {"id": "m3", "prompt": "I regret", "answer": "m-c", "answerText": "not contacting you before the session.", "explanation": "Regret + not + -ing describes the past communication mistake."},
+            {"id": "m4", "prompt": "I understand that", "answer": "m-d", "answerText": "the team had to complete my task.", "explanation": "This recognises the effect on other people."},
+            {"id": "m5", "prompt": "I can attend", "answer": "m-e", "answerText": "the extra practice on Tuesday.", "explanation": "The day makes the repair plan specific."},
+            {"id": "m6", "prompt": "I hope you can forgive me.", "answer": "m-f", "answerText": "Best wishes, Deniz", "explanation": "The polite closing follows the final request."}
+          ]
+        },
+        {
+          "id": "word-list-cloze",
+          "type": "written-answer",
+          "kicker": "Event update",
+          "title": "Kelime listesinden duyuruyu tamamla",
+          "instructions": "Her kelimeyi bir kez kullan. Listede bir fazla kelime var.",
+          "wordBank": ["was", "were", "been", "by", "because", "regret", "attend", "wishes", "tomorrow"],
+          "passage": ["Complete the event update and apology with the words above."],
+          "items": [
+            {"id": "w1", "prompt": "The main hall ___ closed on Friday.", "answer": "was", "explanation": "Singular hall takes was in the past passive."},
+            {"id": "w2", "prompt": "All families ___ informed by email.", "answer": "were", "explanation": "Plural families takes were + informed."},
+            {"id": "w3", "prompt": "The new room has ___ prepared for Saturday.", "answer": "been", "explanation": "Present perfect passive uses has been + V3."},
+            {"id": "w4", "prompt": "The notice was written ___ the organiser.", "answer": "by", "explanation": "By introduces the person who wrote the notice."},
+            {"id": "w5", "prompt": "I missed the meeting ___ my train was delayed.", "answer": "because", "explanation": "Because introduces the reason."},
+            {"id": "w6", "prompt": "I ___ not contacting you earlier.", "answer": "regret", "explanation": "Regret + -ing expresses sadness about a past action."},
+            {"id": "w7", "prompt": "I can ___ the replacement session on Monday.", "answer": "attend", "explanation": "Can is followed by the base verb attend."},
+            {"id": "w8", "prompt": "Best ___, Ada", "answer": "wishes", "explanation": "Best wishes is a standard polite closing."}
+          ]
+        },
+        {
+          "id": "correct-mistakes",
+          "type": "written-answer",
+          "kicker": "Message correction",
+          "title": "Cümledeki tek hatayı düzelt",
+          "instructions": "Her cümlede bir hata var. Gerçek bir mesajda kullanılabilecek doğru cümleyi yaz.",
+          "items": [
+            {"id": "e1", "prompt": "The workshop was postpone yesterday.", "answer": "The workshop was postponed yesterday", "explanation": "Past passive requires was + past participle postponed."},
+            {"id": "e2", "prompt": "The invitations was sent on Friday.", "answer": "The invitations were sent on Friday", "explanation": "Plural invitations takes were, not was."},
+            {"id": "e3", "prompt": "The form must signed before Monday.", "answer": "The form must be signed before Monday", "explanation": "Modal passive requires must + be + past participle."},
+            {"id": "e4", "prompt": "I am sorry to missed the rehearsal.", "answer": "I am sorry I missed the rehearsal", "explanation": "After the apology opening, use the full past simple clause I missed."},
+            {"id": "e5", "prompt": "I regret not contact you earlier.", "answer": "I regret not contacting you earlier", "explanation": "Regret is followed here by not + -ing."},
+            {"id": "e6", "prompt": "I can attended the extra practice on Tuesday.", "answer": "I can attend the extra practice on Tuesday", "explanation": "Can is followed by the base verb attend."},
+            {"id": "e7", "prompt": "Best wish, Deniz", "answer": "Best wishes, Deniz", "explanation": "The standard closing phrase is Best wishes in the plural."}
+          ]
+        }
+      ]
+    }
+  }
+}

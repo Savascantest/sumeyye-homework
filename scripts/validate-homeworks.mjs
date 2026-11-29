@@ -5,7 +5,7 @@ import { collectContextualPracticeErrors } from './lib/contextual-practice.mjs';
 
 const root = path.resolve('public/homeworks');
 const index = JSON.parse(fs.readFileSync(path.join(root, 'index.json'), 'utf8'));
-const gameKey = { learn: 'learn', read: 'read', listen: 'listening', sort: 'sort', order: 'order', quiz: 'quizzes', exam: 'exam' };
+const gameKey = { learn: 'learn', read: 'read', listen: 'listening', sort: 'sort', order: 'order', quiz: 'quizzes', writing: 'writing', exam: 'exam' };
 const errors = [];
 
 function requireValue(value, message) {
