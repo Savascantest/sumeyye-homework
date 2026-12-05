@@ -1,0 +1,274 @@
+{
+  "id": "homework-2026-12-05-founder-business-listening",
+  "date": "2026-12-05",
+  "cycleDate": "2026-11-30",
+  "lessonDate": "2026-12-05",
+  "dateLabel": "5 Aralık 2026",
+  "student": "Miray",
+  "title": "Founder, Products, Sales ve Listening",
+  "subtitle": "Bir şirket hikâyesinde iş kelimelerini ayırt et; kişisel ilgi alanlarıyla ilgili dinleme ayrıntılarını yakala.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn", "read", "listen", "sort", "order", "quiz", "exam"],
+  "game": {
+    "learn": [
+      {
+        "id": "business-word-families",
+        "shortTitle": "Business words",
+        "title": "Şirket hikâyesinin ana kelimeleri",
+        "intro": "Kelimenin cümlede kişi, eylem, ürün veya sonuç anlatmasına bak; benzer görünen sözcükleri görevlerine göre ayır.",
+        "cards": [
+          {"title": "founder", "text": "Bir şirketi veya kuruluşu başlatan kişidir.", "examples": ["Lina is the founder of GreenStep.", "The founder started the company in 2022."]},
+          {"title": "produce", "text": "Bir şeyi üretmek anlamına gelen fiildir.", "examples": ["The workshop produces wooden toys.", "They produce fifty bags a week."]},
+          {"title": "product", "text": "Bir şirketin ürettiği veya sattığı şeydir.", "examples": ["Their newest product is a travel bottle.", "This product is made from recycled glass."]},
+          {"title": "sales", "text": "Satış miktarını veya satış bölümünü anlatan isimdir.", "examples": ["Online sales increased in June.", "Arda works in sales."]},
+          {"title": "oversee", "text": "Bir işi kontrol edip doğru ilerlemesini sağlamak anlamına gelir.", "examples": ["Lina oversees production every morning.", "The manager oversees the delivery team."]}
+        ]
+      },
+      {
+        "id": "listening-for-clues",
+        "shortTitle": "Listening clues",
+        "title": "Dinlerken ayrıntıyı nasıl yakalarsın?",
+        "intro": "Her kelimeyi çevirmek yerine kişi, etkinlik, sıklık ve karşılaştırma ipuçlarını bir araya getir.",
+        "cards": [
+          {"title": "Kişiyi sabitle", "text": "Her konuşmacının adını ve ona ait etkinliği ayrı not et.", "examples": ["Emir → most mornings", "Paul → once or twice a week"]},
+          {"title": "Sıklık sözlerini yakala", "text": "Usually, normally, often, sometimes ve never cevabın sınırını belirler.", "examples": ["I normally practise twice a week.", "Sometimes it is hard to find time."]},
+          {"title": "Eski ve yeni durumu ayır", "text": "Used to geçmiş alışkanlığı; now güncel durumu gösterir.", "examples": ["I used to travel for an hour.", "Now I study at home."]},
+          {"title": "Çeldiriciyi bekle", "text": "Konuşmacı bir etkinlikten söz edip sonra bunun başkasının hobisi olduğunu açıklayabilir.", "examples": ["My friend gardens, but I collect coins.", "My neighbour plays guitar; I go to parties."]},
+          {"title": "Anahtar kelimeyi doğrula", "text": "Tek bir kelimeyle karar verme; aynı fikri destekleyen ikinci ayrıntıyı bekle.", "examples": ["cups + about 200 → cup collection", "train + 60 minutes → saved travel time"]}
+        ]
+      }
+    ],
+    "read": {
+      "title": "The Founder of BrightPath Bikes",
+      "instructions": "Şirketin nasıl başladığını, ne ürettiğini, satışların nasıl değiştiğini ve kurucunun hangi işi yönettiğini gösteren cümlelere dokun.",
+      "selectionExplanation": "Seçtiğin cümleler kurucu, ürün, üretim, satış ve yönetim bilgilerini doğrudan kanıtlıyor.",
+      "tokens": [
+        {"id": "1", "text": "Five years ago, Lina Aras repaired an old bicycle in her family's garage. ", "target": false},
+        {"id": "2", "text": "Her neighbours liked the simple design and asked whether she could build bikes for them. ", "target": false},
+        {"id": "3", "text": "Lina became the founder of a small company called BrightPath Bikes. ", "target": true},
+        {"id": "4", "text": "At first, the company had two workers and produced only four bicycles a month. ", "target": true},
+        {"id": "5", "text": "Its main product was a light city bike made for short daily journeys. ", "target": true},
+        {"id": "6", "text": "Customers could choose three colours and add a front basket. ", "target": false},
+        {"id": "7", "text": "After a local newspaper shared Lina's story, online sales increased quickly. ", "target": true},
+        {"id": "8", "text": "The company moved to a larger workshop near the train station. ", "target": false},
+        {"id": "9", "text": "Today, twelve employees produce bicycles, helmets and repair kits. ", "target": true},
+        {"id": "10", "text": "Lina still oversees product quality and checks one finished bicycle every morning. ", "target": true},
+        {"id": "11", "text": "She also meets customers once a month to hear their ideas. ", "target": false},
+        {"id": "12", "text": "The team plans to open a second workshop next year. ", "target": false}
+      ],
+      "questions": [
+        {"id": "r1", "prompt": "How did Lina's business idea begin?", "options": ["Neighbours asked her to build bikes", "She bought a large factory", "A school gave her twelve workers"], "answer": "Neighbours asked her to build bikes", "explanation": "Their interest turned one repair project into a business idea."},
+        {"id": "r2", "prompt": "What was the company's first main product?", "options": ["A light city bike", "A train repair kit", "A newspaper"], "answer": "A light city bike", "explanation": "The fifth sentence identifies the first main product."},
+        {"id": "r3", "prompt": "What caused online sales to increase?", "options": ["A newspaper shared Lina's story", "The workshop closed", "Customers stopped cycling"], "answer": "A newspaper shared Lina's story", "explanation": "The text directly connects the article with the increase."},
+        {"id": "r4", "prompt": "What does the company produce today?", "options": ["Bicycles, helmets and repair kits", "Only front baskets", "Books and computers"], "answer": "Bicycles, helmets and repair kits", "explanation": "The ninth sentence lists all three product groups."},
+        {"id": "r5", "prompt": "Which responsibility does Lina still have?", "options": ["She oversees product quality", "She writes the local newspaper", "She drives the train"], "answer": "She oversees product quality", "explanation": "She checks quality and one finished bicycle every morning."}
+      ],
+      "extra": {
+        "title": "From Weekend Hobby to Small Business",
+        "instructions": "Metni oku; hobinin ürüne, ürünün de düzenli satışa nasıl dönüştüğünü kanıtlayan ayrıntıları kullan.",
+        "paragraphs": [
+          "Arda Demir began making notebooks as a weekend hobby. He folded recycled paper, added colourful covers and gave the first notebooks to friends. One friend took a notebook to work, and several colleagues asked where they could buy one. Arda realised that people wanted simple products made from reused materials, so he created the fictional company PaperMoon Studio.",
+          "During the first year, Arda produced every notebook at his kitchen table. He sold them at a monthly neighbourhood market and kept a careful record of customer comments. Sales were slow in winter, but they grew when he introduced a weekly planner for students. The planner became the company's most popular product because it was light, affordable and easy to personalise.",
+          "PaperMoon now has four employees. Two people produce notebooks, one person manages online orders, and Arda oversees design and quality. He does not make every item himself anymore, but he checks new materials and approves each new product before it is sold. The company still joins the neighbourhood market because Arda believes direct conversations with customers help the business improve."
+        ],
+        "questions": [
+          {"id": "er1", "prompt": "What first showed Arda that people might buy his notebooks?", "options": ["His friend's colleagues asked where to buy one", "A bank offered him money", "A factory sent him a planner"], "answer": "His friend's colleagues asked where to buy one", "explanation": "Their questions provided the first evidence of customer interest."},
+          {"id": "er2", "prompt": "Where did Arda produce notebooks during the first year?", "options": ["At his kitchen table", "At a train station", "In a school library"], "answer": "At his kitchen table", "explanation": "The second paragraph states the original production place."},
+          {"id": "er3", "prompt": "Which product increased sales?", "options": ["A weekly student planner", "A bicycle helmet", "A glass bottle"], "answer": "A weekly student planner", "explanation": "Sales grew after the planner was introduced."},
+          {"id": "er4", "prompt": "Who manages online orders now?", "options": ["One employee", "Every customer", "Arda's neighbour"], "answer": "One employee", "explanation": "The final paragraph divides the team's responsibilities."},
+          {"id": "er5", "prompt": "Why does the company still attend the neighbourhood market?", "options": ["Customer conversations help it improve", "Online sales are forbidden", "The team cannot produce notebooks"], "answer": "Customer conversations help it improve", "explanation": "Arda values direct feedback even after the company has grown."}
+        ]
+      }
+    },
+    "listening": {
+      "level": "A2",
+      "title": "Talking About Personal Interests",
+      "source": "British Council LearnEnglish",
+      "resource": "Talking about personal interests",
+      "instructions": "İlk dinlemede Emir ve Paul'un ortak ilgi alanını bul; ikinci dinlemede sıklık ifadelerini ve her kişiye ait ayrıntıyı not et.",
+      "task": "Konuşmacı, etkinlik ve sıklık bilgisini doğru biçimde eşleştir.",
+      "followUp": "Kendi hobin hakkında What do you do…? ve How often…? sorularına iki kısa cevap hazırla.",
+      "url": "https://learnenglish.britishcouncil.org/free-resources/speaking/a2/talking-about-personal-interests",
+      "questions": [
+        {"id": "l1", "prompt": "What does Emir bring Paul?", "options": ["A cup of tea", "A weekly planner", "A bicycle helmet"], "answer": "A cup of tea", "explanation": "The conversation begins when Emir brings Paul tea."},
+        {"id": "l2", "prompt": "Which activity has Paul recently started?", "options": ["Meditation", "Gardening", "Collecting coins"], "answer": "Meditation", "explanation": "Paul says that meditation is his recent activity."},
+        {"id": "l3", "prompt": "When does Emir usually practise?", "options": ["Most mornings", "Only in winter", "Every Friday night"], "answer": "Most mornings", "explanation": "Emir gives this frequency when Paul asks how often he practises."},
+        {"id": "l4", "prompt": "How often does Paul normally meditate?", "options": ["Once or twice a week", "Three times a day", "Once a year"], "answer": "Once or twice a week", "explanation": "Paul uses normally and gives a weekly frequency."},
+        {"id": "l5", "prompt": "What sometimes makes practice difficult for Emir?", "options": ["It is hard to find time when work is busy", "He dislikes the activity", "He has no place to sit"], "answer": "It is hard to find time when work is busy", "explanation": "Emir explains that busy days reduce his available time."}
+      ]
+    },
+    "sort": [
+      {"text": "Mina started the company and chose its first name.", "type": "founder", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "The person who starts a company is its founder."},
+      {"text": "The workshop makes fifty lamps every week.", "type": "produce", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "Produce is the action of making goods."},
+      {"text": "The newest item is a small reading lamp.", "type": "product", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "An item made or sold by a company is a product."},
+      {"text": "The company sold twice as many bags in July.", "type": "sales", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "Sales describes the amount of goods sold."},
+      {"text": "The manager checks the whole delivery process.", "type": "oversee", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "To oversee means to supervise and make sure work is done correctly."},
+      {"text": "Ece created the community café three years ago.", "type": "founder", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "Ece is the founder because she created the business."},
+      {"text": "This reusable bottle is our most popular item.", "type": "product", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "The bottle is a product offered to customers."},
+      {"text": "Six employees make the notebooks in the workshop.", "type": "produce", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "They produce the notebooks by making them."},
+      {"text": "Online orders increased after the advertisement.", "type": "sales", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "The increase in orders is an increase in sales."},
+      {"text": "Arda supervises design and quality each morning.", "type": "oversee", "choices": ["founder", "produce", "product", "sales", "oversee"], "explanation": "Supervising design and quality means overseeing them."}
+    ],
+    "order": [
+      {"parts": ["Lina", "is the founder", "of a bicycle company"], "answer": "Lina is the founder of a bicycle company", "hint": "Önce kişiyi, sonra şirketteki rolünü yerleştir.", "explanation": "Founder names the person who started the company."},
+      {"parts": ["The workshop", "produces", "reusable bags"], "answer": "The workshop produces reusable bags", "hint": "Tekil özneyle fiile -s ekle.", "explanation": "Workshop is singular, so the present simple verb is produces."},
+      {"parts": ["Their newest product", "is", "a weekly planner"], "answer": "Their newest product is a weekly planner", "hint": "Ürünü özne, tanımını cümlenin sonu yap.", "explanation": "Product is the item the company offers."},
+      {"parts": ["Online sales", "increased", "after the advertisement"], "answer": "Online sales increased after the advertisement", "hint": "Geçmişteki değişikliği increased ile anlat.", "explanation": "Increased shows a completed rise in sales."},
+      {"parts": ["Arda", "oversees", "design and quality"], "answer": "Arda oversees design and quality", "hint": "Arda'nın kontrol ettiği iki alanı sona getir.", "explanation": "Oversees means he supervises both areas."},
+      {"parts": ["Emir", "usually practises", "most mornings"], "answer": "Emir usually practises most mornings", "hint": "Sıklık zarfını ana fiilden önce kullan.", "explanation": "Usually comes before the present simple main verb practises."},
+      {"parts": ["Paul", "normally meditates", "once or twice a week"], "answer": "Paul normally meditates once or twice a week", "hint": "Kişi, sıklık zarfı, etkinlik ve zaman dizisini izle.", "explanation": "Normally comes before meditates; the weekly phrase gives exact frequency."}
+    ],
+    "quizzes": {
+      "1. Business Vocabulary": [
+        {"id": "b1", "prompt": "Derya created a small company that makes school bags. What is her role?", "options": ["founder", "product", "sales"], "answer": "founder", "explanation": "The person who creates a company is its founder."},
+        {"id": "b2", "prompt": "A workshop makes wooden toys every day. Which verb fits?", "options": ["produce", "product", "founder"], "answer": "produce", "explanation": "Produce is the verb for making goods."},
+        {"id": "b3", "prompt": "A travel bottle is the company's newest item for customers. What is it?", "options": ["product", "sales", "founder"], "answer": "product", "explanation": "An item offered to customers is a product."},
+        {"id": "b4", "prompt": "The company sold 300 planners in June. Which word describes this result?", "options": ["sales", "oversee", "produce"], "answer": "sales", "explanation": "Sales refers to the goods sold or the amount sold."},
+        {"id": "b5", "prompt": "Mert checks production, delivery and safety each day. Which verb describes his job?", "options": ["oversee", "founder", "product"], "answer": "oversee", "explanation": "To oversee is to supervise a process and its quality."},
+        {"id": "b6", "prompt": "The business has twelve workers and sells lamps. Which word names the organisation?", "options": ["company", "product", "sales"], "answer": "company", "explanation": "Company names the business organisation."},
+        {"id": "b7", "prompt": "Customers can buy the notebooks through the website. Which phrase fits?", "options": ["online sales", "company founder", "product quality"], "answer": "online sales", "explanation": "Purchases made through the website are online sales."},
+        {"id": "b8", "prompt": "The manager checks one finished bag for mistakes. What is she checking?", "options": ["product quality", "the founder", "sales staff"], "answer": "product quality", "explanation": "Checking the finished item for mistakes is a quality check."}
+      ],
+      "2. Word Families in Context": [
+        {"id": "w1", "prompt": "The factory can ___ 200 bottles a day.", "options": ["produce", "product", "production is"], "answer": "produce", "explanation": "After can, use the base verb produce."},
+        {"id": "w2", "prompt": "The bottle is made from recycled glass. It is our newest ___.", "options": ["product", "produce", "sales"], "answer": "product", "explanation": "The sentence needs the noun for an item offered by the company."},
+        {"id": "w3", "prompt": "Lina ___ BrightPath Bikes in 2021.", "options": ["founded", "founder", "founding is"], "answer": "founded", "explanation": "The past action of starting the company is founded."},
+        {"id": "w4", "prompt": "Lina is the ___ of BrightPath Bikes.", "options": ["founder", "founded", "produce"], "answer": "founder", "explanation": "The sentence needs the noun for the person who started it."},
+        {"id": "w5", "prompt": "The shop ___ planners online and at the weekend market.", "options": ["sells", "sales", "sold is"], "answer": "sells", "explanation": "Shop is singular, so the present simple verb is sells."},
+        {"id": "w6", "prompt": "Weekend ___ are usually higher after payday.", "options": ["sales", "sells", "sell to"], "answer": "sales", "explanation": "The sentence needs the plural noun for the amount sold."},
+        {"id": "w7", "prompt": "Arda ___ the design team every morning.", "options": ["oversees", "oversee", "oversaw is"], "answer": "oversees", "explanation": "Arda is singular, so present simple takes oversees."},
+        {"id": "w8", "prompt": "Two employees work in the ___ room where notebooks are made.", "options": ["production", "produce", "product is"], "answer": "production", "explanation": "Production is the noun describing the process or area where goods are made."}
+      ],
+      "3. Listening and Hobbies": [
+        {"id": "lq1", "prompt": "In the British Council video, what personal interest do Emir and Paul share?", "options": ["meditation", "bicycle repair", "cup collecting"], "answer": "meditation", "explanation": "Paul recently started meditation, and Emir says he does it too."},
+        {"id": "lq2", "prompt": "Emir practises on most mornings. Which summary is accurate?", "options": ["He usually practises in the morning.", "He never practises.", "He only practises once a year."], "answer": "He usually practises in the morning.", "explanation": "Most mornings supports usually, not never or yearly."},
+        {"id": "lq3", "prompt": "Paul says once or twice a week. What does this phrase describe?", "options": ["how often he meditates", "where he works", "which tea he drinks"], "answer": "how often he meditates", "explanation": "Once or twice a week is a frequency expression."},
+        {"id": "lq4", "prompt": "A speaker mentions gardening but later says it is a friend's hobby. What should the listener do?", "options": ["Assign gardening to the friend", "Ignore the correction", "Choose gardening for every speaker"], "answer": "Assign gardening to the friend", "explanation": "The later clarification identifies the correct owner of the hobby."},
+        {"id": "lq5", "prompt": "A speaker repeats cups and says there are about 200. Which hobby is most likely?", "options": ["collecting cups", "playing drums", "hiking"], "answer": "collecting cups", "explanation": "The repeated noun and quantity confirm a collection."},
+        {"id": "lq6", "prompt": "A learner hears used to travel for an hour and now saves time. What changed?", "options": ["The learner no longer spends that hour travelling", "The journey became longer", "The learner stopped studying"], "answer": "The learner no longer spends that hour travelling", "explanation": "Used to contrasts the past journey with the current time saving."},
+        {"id": "lq7", "prompt": "Which note best separates two speakers?", "options": ["Ada—painting; Bora—computer games", "painting and games—everyone", "Ada and Bora—no details"], "answer": "Ada—painting; Bora—computer games", "explanation": "A person-to-activity note prevents details from being mixed."},
+        {"id": "lq8", "prompt": "You miss one word but hear guitar, band and every evening. What is the safest conclusion?", "options": ["The person regularly practises music", "The person owns a bicycle company", "The person never has a hobby"], "answer": "The person regularly practises music", "explanation": "The surrounding clues support a music activity and regular frequency."}
+      ]
+    },
+    "exam": {
+      "title": "Founder Story and Listening Skills Exam",
+      "intro": "Bu prova iş kelimelerini uzun metinde bulmayı, kelime türünü bağlamdan seçmeyi ve dinleme ayrıntılarını güvenilir ipuçlarıyla eşleştirmeyi ölçer.",
+      "formats": [
+        {
+          "id": "highlighted-vocabulary",
+          "type": "written-answer",
+          "kicker": "Business story vocabulary",
+          "title": "Vurgulanan kelimeyi anlamıyla eşleştir",
+          "instructions": "Şirket hikâyesindeki beş sarı kelimeden doğru olanı her açıklamanın yanına yaz.",
+          "passage": [{"parts": [
+            {"text": "Nora Kaya is the "}, {"text": "founder", "highlight": true}, {"text": " of a fictional company called LittleHarbour Foods. The company "}, {"text": "produces", "highlight": true}, {"text": " simple fruit snacks for school cafés. Its first "}, {"text": "product", "highlight": true}, {"text": " was a small apple-and-oat bar. After several cafés added the bar to their menus, monthly "}, {"text": "sales", "highlight": true}, {"text": " grew steadily. Nora now "}, {"text": "oversees", "highlight": true}, {"text": " recipe testing and checks customer feedback every Friday. She does not prepare every snack herself, but she makes sure the ingredients, taste and packaging meet the company's standards."}
+          ]}],
+          "items": [
+            {"id": "v1", "prompt": "the person who started a company", "answer": "founder", "explanation": "Founder identifies Nora's role in creating LittleHarbour Foods."},
+            {"id": "v2", "prompt": "makes goods in regular quantities", "answer": "produces", "explanation": "Produces describes what the company does with the fruit snacks."},
+            {"id": "v3", "prompt": "an item made or sold by a company", "answer": "product", "explanation": "Product refers to the apple-and-oat bar."},
+            {"id": "v4", "prompt": "the amount or activity of selling goods", "answer": "sales", "explanation": "Sales grew when more cafés offered the bar."},
+            {"id": "v5", "prompt": "supervises work and makes sure it is done correctly", "answer": "oversees", "explanation": "Nora oversees testing by supervising the process."}
+          ]
+        },
+        {
+          "id": "open-reading",
+          "type": "open-ended",
+          "kicker": "Company profile · Open response",
+          "title": "Şirket profilini kanıtla cevapla",
+          "instructions": "Cevabını metindeki ayrıntıyla destekle. Model cevap olası doğru cevaplardan biridir.",
+          "passage": [
+            "When Eren was fourteen, he enjoyed repairing old desk lamps as a hobby. He replaced broken switches, cleaned the metal parts and gave the lamps to relatives. A neighbour asked him to repair six lamps for a small guesthouse, and Eren saw that careful repair work could become a useful service.",
+            "Three years later, Eren founded NorthStar Light, a fictional company that repairs lamps and produces simple replacement parts. The first product was a metal switch cover that made old lamps safer. At the beginning, Eren worked alone and sold parts at a monthly market. Sales increased after a local hotel ordered fifty covers and recommended the company to other businesses.",
+            "NorthStar Light now has five employees. Two technicians repair lamps, two workers produce replacement parts, and Eren oversees customer service and quality. He checks difficult repairs, reads every complaint and meets the team each Monday. The company plans to add online sales next spring, but Eren wants the ordering system to be tested carefully before customers use it."
+          ],
+          "items": [
+            {"id": "o1", "prompt": "How did Eren first practise his repair skills?", "answer": "He repaired old desk lamps as a hobby.", "explanation": "The first sentence gives the original hobby and object."},
+            {"id": "o2", "prompt": "What showed Eren that the hobby could become a service?", "answer": "A neighbour asked him to repair six lamps for a guesthouse.", "explanation": "The neighbour's request was the first larger job."},
+            {"id": "o3", "prompt": "What was NorthStar Light's first product?", "answer": "A metal switch cover for old lamps.", "explanation": "The second paragraph names the item and its safety purpose."},
+            {"id": "o4", "prompt": "Why did sales increase?", "answer": "A hotel ordered fifty covers and recommended the company.", "explanation": "The large order and recommendation brought more business."},
+            {"id": "o5", "prompt": "What must happen before online sales begin?", "answer": "The ordering system must be tested carefully.", "explanation": "Eren wants testing completed before customers use the system."}
+          ]
+        },
+        {
+          "id": "business-word-gaps",
+          "type": "written-answer",
+          "kicker": "Business words in context",
+          "title": "Boşluğa doğru kelime biçimini yaz",
+          "instructions": "Parantezdeki ipucuya ve cümlenin görevine bakarak tek doğru kelimeyi yaz.",
+          "items": [
+            {"id": "g1", "prompt": "Lina is the ___ of BrightPath Bikes. (person who started it)", "answer": "founder", "explanation": "The sentence needs the person noun founder."},
+            {"id": "g2", "prompt": "The workshop can ___ twenty bags a day. (make)", "answer": "produce", "explanation": "After can, use the base verb produce."},
+            {"id": "g3", "prompt": "The weekly planner is the company's most popular ___. (item)", "answer": "product", "explanation": "The item sold by the company is a product."},
+            {"id": "g4", "prompt": "Online ___ increased after the advertisement. (amount sold)", "answer": "sales", "explanation": "The plural noun sales describes the amount sold."},
+            {"id": "g5", "prompt": "Arda ___ design and quality every morning. (supervise)", "answer": "oversees", "explanation": "Arda is singular, so the present simple form is oversees."},
+            {"id": "g6", "prompt": "Mina ___ the company in 2022. (start)", "answer": "founded", "explanation": "The past action of starting a company is founded."},
+            {"id": "g7", "prompt": "The shop ___ notebooks at the weekend market. (offer for money)", "answer": "sells", "explanation": "Shop is singular, so the present simple verb is sells."},
+            {"id": "g8", "prompt": "Two employees work in ___. (the process of making goods)", "answer": "production", "explanation": "Production is the noun for the process or department that makes goods."}
+          ]
+        },
+        {
+          "id": "matching-halves",
+          "type": "match-halves",
+          "kicker": "Business and listening clues",
+          "title": "Cümlelerin iki yarısını eşleştir",
+          "instructions": "Anlamı doğal ve tek biçimde tamamlayan ikinci yarıyı seç.",
+          "options": [
+            {"id": "m-a", "text": "who started the company in 2022."},
+            {"id": "m-b", "text": "fifty reusable bags every week."},
+            {"id": "m-c", "text": "after the newspaper shared the story."},
+            {"id": "m-d", "text": "design and product quality."},
+            {"id": "m-e", "text": "most mornings before work."},
+            {"id": "m-f", "text": "once or twice a week."}
+          ],
+          "items": [
+            {"id": "m1", "prompt": "Lina is the founder", "answer": "m-a", "answerText": "who started the company in 2022.", "explanation": "Founder is the person who starts the company."},
+            {"id": "m2", "prompt": "The workshop produces", "answer": "m-b", "answerText": "fifty reusable bags every week.", "explanation": "Produces connects naturally with the goods and weekly quantity."},
+            {"id": "m3", "prompt": "Online sales increased", "answer": "m-c", "answerText": "after the newspaper shared the story.", "explanation": "The after-clause explains what caused the increase."},
+            {"id": "m4", "prompt": "Arda oversees", "answer": "m-d", "answerText": "design and product quality.", "explanation": "These are the two areas he supervises."},
+            {"id": "m5", "prompt": "Emir usually practises", "answer": "m-e", "answerText": "most mornings before work.", "explanation": "Most mornings gives Emir's regular frequency."},
+            {"id": "m6", "prompt": "Paul normally meditates", "answer": "m-f", "answerText": "once or twice a week.", "explanation": "Once or twice a week gives Paul's frequency."}
+          ]
+        },
+        {
+          "id": "word-list-cloze",
+          "type": "written-answer",
+          "kicker": "Growing company update",
+          "title": "Kelime listesinden metni tamamla",
+          "instructions": "Her kelimeyi bir kez kullan. Listede bir fazla kelime var.",
+          "wordBank": ["founder", "company", "produce", "product", "sales", "oversees", "customers", "online", "yesterday"],
+          "passage": ["Complete the fictional company profile with the words above."],
+          "items": [
+            {"id": "c1", "prompt": "Mina is the ___ of RiverStone Bags.", "answer": "founder", "explanation": "Founder names the person who started the business."},
+            {"id": "c2", "prompt": "The ___ began in a small garage.", "answer": "company", "explanation": "Company names the business organisation."},
+            {"id": "c3", "prompt": "Three employees ___ school bags from recycled fabric.", "answer": "produce", "explanation": "Plural employees takes the base verb produce."},
+            {"id": "c4", "prompt": "Their newest ___ has a waterproof pocket.", "answer": "product", "explanation": "The bag offered to buyers is a product."},
+            {"id": "c5", "prompt": "Website ___ increased during the summer.", "answer": "sales", "explanation": "Sales describes the amount sold through the website."},
+            {"id": "c6", "prompt": "Mina ___ production and delivery.", "answer": "oversees", "explanation": "Mina is singular, so present simple takes oversees."},
+            {"id": "c7", "prompt": "She reads messages from ___ every Friday.", "answer": "customers", "explanation": "Customers are the people who buy and comment on the bags."},
+            {"id": "c8", "prompt": "The team plans to open an ___ shop next year.", "answer": "online", "explanation": "Online describes a shop customers use through the internet."}
+          ]
+        },
+        {
+          "id": "correct-mistakes",
+          "type": "written-answer",
+          "kicker": "Profile and listening correction",
+          "title": "Cümledeki tek hatayı düzelt",
+          "instructions": "Her cümlede bir hata var. Bağlamda doğal ve doğru olacak biçimde yeniden yaz.",
+          "items": [
+            {"id": "e1", "prompt": "Lina is the found of the company.", "answer": "Lina is the founder of the company", "explanation": "Founder is the noun for the person who started the company."},
+            {"id": "e2", "prompt": "The workshop product fifty bags a week.", "answer": "The workshop produces fifty bags a week", "explanation": "The sentence needs the action verb produces; workshop is singular."},
+            {"id": "e3", "prompt": "Their newest produce is a weekly planner.", "answer": "Their newest product is a weekly planner", "explanation": "The item noun is product, not the verb produce."},
+            {"id": "e4", "prompt": "Online sells increased in June.", "answer": "Online sales increased in June", "explanation": "The noun for the amount sold is sales."},
+            {"id": "e5", "prompt": "Arda oversee product quality every morning.", "answer": "Arda oversees product quality every morning", "explanation": "Arda is singular, so the present simple verb takes -s."},
+            {"id": "e6", "prompt": "Emir usually practise most mornings.", "answer": "Emir usually practises most mornings", "explanation": "Emir is singular, so the present simple verb is practises."},
+            {"id": "e7", "prompt": "Paul meditates once or twice a weak.", "answer": "Paul meditates once or twice a week", "explanation": "Week is the time period; weak means not strong."}
+          ]
+        }
+      ]
+    }
+  }
+}

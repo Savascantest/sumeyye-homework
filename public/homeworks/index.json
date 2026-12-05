@@ -1,6 +1,14 @@
 {
   "lessons": [
     {
+      "id": "homework-2026-12-05-founder-business-listening",
+      "date": "2026-12-05",
+      "cycleDate": "2026-11-30",
+      "lessonDate": "2026-12-05",
+      "title": "Founder, Products, Sales ve Listening",
+      "path": "homework-2026-12-05-founder-business-listening/homework.json"
+    },
+    {
       "id": "homework-2026-11-29-passive-apology-letter",
       "date": "2026-11-29",
       "cycleDate": "2026-11-23",
