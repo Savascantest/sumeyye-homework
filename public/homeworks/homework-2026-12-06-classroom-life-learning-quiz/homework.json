@@ -1,0 +1,51 @@
+{
+  "id": "homework-2026-12-06-classroom-life-learning-quiz",
+  "date": "2026-12-06",
+  "cycleDate": "2026-11-30",
+  "lessonDate": "2026-12-06",
+  "dateLabel": "6 Aralık 2026",
+  "student": "Miray",
+  "title": "Theme 2 Classroom Life & Learning Quiz",
+  "subtitle": "Grade 7 Theme 2 için okuma, kelime, dinleme ve dilbilgisi sınav provası.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn"],
+  "quizPractice": {
+    "label": "Quiz Practice",
+    "path": "homework-2026-12-06-classroom-life-learning-quiz/quiz-practice.html"
+  },
+  "game": {
+    "learn": [
+      {
+        "id": "quiz-guide",
+        "shortTitle": "Quiz Guide",
+        "title": "Grade 7 Theme 2 sınav provası",
+        "intro": "Yukarıdaki Quiz Practice düğmesine bas. Etkinlik aynı sayfada açılır; üstteki Ödeve dön düğmesiyle bu ekrana geri gelebilirsin.",
+        "cards": [
+          {
+            "title": "Reading & Vocabulary",
+            "text": "İki metni oku, açık uçlu soruları cevapla ve sarı vurgulu kelimeleri İngilizce anlamlarıyla eşleştir.",
+            "examples": ["Read the whole question before returning to the text.", "Use one or two complete sentences for open answers."]
+          },
+          {
+            "title": "Listening",
+            "text": "İlk dinlemede ana fikri, ikinci dinlemede eksik sözcükleri yakala. İlk kayıt sayfanın içinde çalışır; ikinci çalışma British Council sayfasından açılır.",
+            "examples": ["Listen once without typing.", "Replay only the part you need."]
+          },
+          {
+            "title": "Grammar & Matching",
+            "text": "Verb forms, question tags, cümle yarılarını eşleştirme ve word bank bölümlerinde bağlama göre tek doğru cevabı yaz.",
+            "examples": ["Check the subject before choosing is or are.", "Use the same auxiliary in a question tag."]
+          },
+          {
+            "title": "Progress",
+            "text": "Cevapların ve sonuçların bu tarayıcıda otomatik saklanır. Reset quiz düğmesini yalnızca baştan başlamak istediğinde kullan.",
+            "examples": ["Finish one section at a time.", "Review corrections before moving on."]
+          }
+        ]
+      }
+    ]
+  }
+}

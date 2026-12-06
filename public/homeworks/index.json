@@ -1,6 +1,14 @@
 {
   "lessons": [
     {
+      "id": "homework-2026-12-06-classroom-life-learning-quiz",
+      "date": "2026-12-06",
+      "cycleDate": "2026-11-30",
+      "lessonDate": "2026-12-06",
+      "title": "Theme 2 Classroom Life & Learning Quiz",
+      "path": "homework-2026-12-06-classroom-life-learning-quiz/homework.json"
+    },
+    {
       "id": "homework-2026-12-05-founder-business-listening",
       "date": "2026-12-05",
       "cycleDate": "2026-11-30",

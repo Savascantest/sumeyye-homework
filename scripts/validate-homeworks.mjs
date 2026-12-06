@@ -24,6 +24,16 @@ for (const lesson of index.lessons || []) {
   const sections = (homework.sections || []).map((section) => typeof section === 'string' ? section : section.id);
   requireValue(homework.id, `${lesson.id}: id is missing`);
   requireValue(homework.game, `${lesson.id}: game data is missing`);
+  if (homework.quizPractice) {
+    requireValue(homework.quizPractice.label, `${lesson.id}: quiz practice label is missing`);
+    requireValue(homework.quizPractice.path, `${lesson.id}: quiz practice path is missing`);
+    const activityPath = homework.quizPractice.path || '';
+    if (activityPath.includes('..') || !activityPath.endsWith('.html')) {
+      errors.push(`${lesson.id}: quiz practice path must be a safe HTML path`);
+    } else if (!fs.existsSync(path.join(root, activityPath))) {
+      errors.push(`${lesson.id}: quiz practice HTML is missing`);
+    }
+  }
   for (const section of sections) {
     if (!gameKey[section]) errors.push(`${lesson.id}: unknown tab ${section}`);
     else requireValue(homework.game?.[gameKey[section]], `${lesson.id}: ${section} tab has no data`);
