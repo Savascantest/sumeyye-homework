@@ -1,0 +1,259 @@
+{
+  "id": "homework-2026-12-13-past-forms-pronouns-sentence-structure",
+  "date": "2026-12-13",
+  "cycleDate": "2026-12-07",
+  "lessonDate": "2026-12-13",
+  "dateLabel": "13 Aralık 2026",
+  "student": "Miray",
+  "title": "Past Forms, Pronouns ve Sentence Structure Revision",
+  "subtitle": "Okuma içinde geçmiş olayları, belirsiz zamirleri ve doğru cümle sırasını birlikte tekrar et.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn", "read", "sort", "order", "quiz", "exam"],
+  "game": {
+    "learn": [
+      {
+        "id": "past-story-forms",
+        "shortTitle": "Past forms",
+        "title": "Olay ile arka planı ayır",
+        "intro": "Past simple tamamlanan ana olayı; past continuous o sırada devam eden arka plan eylemini anlatır. Used to ise eski ve artık değişmiş alışkanlığı gösterir.",
+        "cards": [
+          {"title": "Past simple", "text": "Tamamlanan olayı ikinci hâl veya -ed ile anlat.", "examples": ["The lights went out at nine.", "Mina opened the cupboard."]},
+          {"title": "Past continuous", "text": "Devam eden arka plan için was/were + verb-ing kullan.", "examples": ["Mina was washing the dishes.", "The children were doing homework."]},
+          {"title": "When ile kesilen eylem", "text": "Devam eden eylem past continuous, onu kesen kısa olay past simple olur.", "examples": ["I was reading when the phone rang.", "They were walking when it started to rain."]},
+          {"title": "Used to", "text": "Geçmişte düzenli olan ama artık değişen alışkanlığı used to + base verb ile anlat.", "examples": ["We used to visit every summer.", "Ece didn't use to enjoy history."]}
+        ]
+      },
+      {
+        "id": "indefinite-pronouns",
+        "shortTitle": "Pronouns",
+        "title": "Kişi ve şeyi belirsiz zamirle anlat",
+        "intro": "Someone, anyone ve no one kişileri; something, anything ve nothing şeyleri anlatır. Bu sözcükler özne olduğunda tekil fiil alır.",
+        "cards": [
+          {"title": "someone / something", "text": "Olumlu cümlede belirsiz bir kişi veya şey.", "examples": ["Someone knocked on the door.", "Something moved behind the box."]},
+          {"title": "anyone / anything", "text": "Soru ve olumsuz cümlede belirsiz kişi veya şey.", "examples": ["Did anyone hear the noise?", "We didn't find anything under the chair."]},
+          {"title": "no one / nothing", "text": "Hiç kimse veya hiçbir şey; ek bir not kullanmadan olumsuz anlam taşır.", "examples": ["No one was in the hall.", "Nothing happened after midnight."]},
+          {"title": "Tekil fiil", "text": "Belirsiz zamir özne olduğunda is/was/has gibi tekil fiil kullanılır.", "examples": ["Everyone was ready.", "Nothing looks broken."]}
+        ]
+      },
+      {
+        "id": "sentence-structure",
+        "shortTitle": "Sentence order",
+        "title": "Cümlenin iskeletini sağlam kur",
+        "intro": "Önce özneyi ve fiili bul; ardından nesne, yer ve zamanı ekle. Doğum yılı için in + yıl; iki ebeveyn için parents kullan.",
+        "roles": [
+          {"key": "S", "label": "Özne", "question": "Kim / ne?", "examples": "Ece"},
+          {"key": "V", "label": "Fiil", "question": "Ne yaptı?", "examples": "found"},
+          {"key": "O", "label": "Nesne", "question": "Neyi / kimi?", "examples": "a key"},
+          {"key": "P", "label": "Yer", "question": "Nerede?", "examples": "under the shelf"},
+          {"key": "T", "label": "Zaman", "question": "Ne zaman?", "examples": "yesterday"}
+        ],
+        "cards": [
+          {"title": "Temel sıra", "text": "[[S:Ece]] [[V:found]] [[O:a key]] [[P:under the shelf]] [[T:yesterday]].", "examples": ["Subject + verb + object + place + time"]},
+          {"title": "Doğum yılı", "text": "Yıldan önce in kullan: She was born in 2013.", "examples": ["Arda was born in 2012.", "His parents moved in 2015."]},
+          {"title": "parent / parents", "text": "Bir ebeveyn için parent; anne ve baba birlikte anlatılıyorsa parents.", "examples": ["Her parent called the school.", "Her parents were born in Ankara."]},
+          {"title": "Özne eksik kalmasın", "text": "İngilizce cümlede fiili yapan açık bir özne bulunur; nothing ve someone kendileri özne olabilir.", "examples": ["Nothing changed.", "Someone left a note."]}
+        ]
+      }
+    ],
+    "read": {
+      "title": "The Missing Folder",
+      "instructions": "Ana olayları, devam eden arka plan eylemlerini ve belirsiz zamirlerin neyi anlattığını gösteren altı cümleye dokun.",
+      "selectionExplanation": "Seçilen cümleler geçmiş olay zincirini ve belirsiz kişi/şey ifadelerini doğrudan kuruyor.",
+      "tokens": [
+        {"id": "1", "text": "Last Tuesday, the students were preparing posters in the art room. ", "target": true},
+        {"id": "2", "text": "Ece was cutting coloured paper while Arda was checking the project list. ", "target": true},
+        {"id": "3", "text": "Suddenly, someone turned off the main light. ", "target": true},
+        {"id": "4", "text": "The room became quiet for a few seconds. ", "target": false},
+        {"id": "5", "text": "When the light came back, the blue project folder was missing. ", "target": true},
+        {"id": "6", "text": "No one knew who had moved it, and they couldn't see anything near the desks. ", "target": true},
+        {"id": "7", "text": "Ece used to keep every folder on the top shelf, but that shelf was empty. ", "target": false},
+        {"id": "8", "text": "Arda looked under the paper box and found something blue. ", "target": true},
+        {"id": "9", "text": "It was only a ruler, not the folder. ", "target": false},
+        {"id": "10", "text": "A few minutes later, their teacher found the folder beside the printer. ", "target": false},
+        {"id": "11", "text": "She had moved it earlier because the table was wet. ", "target": false}
+      ],
+      "questions": [
+        {"id": "r1", "prompt": "What were the students doing when the light went out?", "options": ["They were preparing posters", "They were leaving school", "They were taking an exam"], "answer": "They were preparing posters", "explanation": "The opening sentence gives the activity already in progress."},
+        {"id": "r2", "prompt": "What happened immediately after the light came back?", "options": ["They noticed the folder was missing", "They found the folder under a desk", "They finished every poster"], "answer": "They noticed the folder was missing", "explanation": "The missing folder is the next completed event in the story."},
+        {"id": "r3", "prompt": "Who knew where the folder was at first?", "options": ["No one", "Every student", "Arda's parents"], "answer": "No one", "explanation": "No one means that none of the people had the information."},
+        {"id": "r4", "prompt": "What did Arda find under the paper box?", "options": ["Something blue that was a ruler", "The missing folder", "Nothing at all"], "answer": "Something blue that was a ruler", "explanation": "The object looked promising, but the next sentence identifies it as a ruler."},
+        {"id": "r5", "prompt": "Why had the teacher moved the folder?", "options": ["The table was wet", "Someone asked for it", "The printer was broken"], "answer": "The table was wet", "explanation": "The final sentence gives the teacher's practical reason."}
+      ],
+      "extra": {
+        "title": "A Surprise at the Community Centre",
+        "instructions": "Ana olay, arka plan ve zamir referansını birlikte takip et.",
+        "paragraphs": [
+          "On Saturday morning, Duru and Bora were helping at a community centre. Duru was arranging books while Bora was carrying boxes into a storage room. They used to visit the centre only for sports, but this year they joined its weekend volunteer team.",
+          "While Bora was moving the last box, he heard something behind a cupboard. He asked whether anyone else had heard it, but no one answered. Duru came into the room and listened carefully. Nothing moved for a moment, so they decided to look behind the cupboard together.",
+          "They found a small battery-powered toy that was still making a quiet sound. Someone had left it inside an open box. Bora switched it off, and Duru put it on the lost-property shelf. Their supervisor was relieved because nothing in the room was damaged."
+        ],
+        "questions": [
+          {"id": "er1", "prompt": "What was Duru doing at the start?", "options": ["She was arranging books", "She was playing sports", "She was repairing a cupboard"], "answer": "She was arranging books", "explanation": "The first paragraph gives her ongoing task."},
+          {"id": "er2", "prompt": "What did Bora hear while he was moving a box?", "options": ["Something behind a cupboard", "Anyone in the hall", "A broken window"], "answer": "Something behind a cupboard", "explanation": "Something refers to the unidentified sound source."},
+          {"id": "er3", "prompt": "Why did no one answer Bora?", "options": ["No other person said they heard it", "Everyone had left the building", "The centre was closed"], "answer": "No other person said they heard it", "explanation": "No one reports the absence of a responding person."},
+          {"id": "er4", "prompt": "What caused the sound?", "options": ["A battery-powered toy", "A damaged cupboard", "A printer"], "answer": "A battery-powered toy", "explanation": "The third paragraph identifies the object."},
+          {"id": "er5", "prompt": "What showed that the situation ended safely?", "options": ["Nothing in the room was damaged", "The toy disappeared", "The supervisor closed the centre"], "answer": "Nothing in the room was damaged", "explanation": "The final clause confirms that there was no damage."}
+        ]
+      }
+    },
+    "sort": [
+      {"text": "The phone rang at eight o'clock.", "type": "completed event", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Rang is a short completed past event."},
+      {"text": "Mina was washing the dishes.", "type": "background action", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Was washing describes an action in progress."},
+      {"text": "Someone left a note on the desk.", "type": "person pronoun", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Someone refers to an unidentified person."},
+      {"text": "Nothing moved behind the curtain.", "type": "thing pronoun", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Nothing refers to the absence of a thing or event."},
+      {"text": "The children were studying when the lights went out.", "type": "background action", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Were studying was already in progress when another event happened."},
+      {"text": "No one knew the answer.", "type": "person pronoun", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "No one means not a single person."},
+      {"text": "We found something under the shelf.", "type": "thing pronoun", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Something refers to an unidentified object."},
+      {"text": "The teacher opened the classroom door.", "type": "completed event", "choices": ["completed event", "background action", "person pronoun", "thing pronoun"], "explanation": "Opened describes one finished action."}
+    ],
+    "order": [
+      {"parts": ["Ece", "found", "a key", "under the shelf", "yesterday"], "answer": "Ece found a key under the shelf yesterday", "hint": "Özne, fiil, nesne, yer ve zaman sırasını izle.", "explanation": "The sentence follows subject–verb–object–place–time order."},
+      {"parts": ["Mina", "was washing", "the dishes", "when the phone rang"], "answer": "Mina was washing the dishes when the phone rang", "hint": "Devam eden eylemi kısa olaydan önce yerleştir.", "explanation": "Past continuous gives the background; past simple gives the interruption."},
+      {"parts": ["Someone", "left", "a blue folder", "beside the printer"], "answer": "Someone left a blue folder beside the printer", "hint": "Someone özne olarak cümlenin başında gelir.", "explanation": "Someone is the subject and takes the past verb left."},
+      {"parts": ["Nothing", "was", "damaged", "in the storage room"], "answer": "Nothing was damaged in the storage room", "hint": "Nothing tekil özne olduğu için was kullan.", "explanation": "Nothing takes the singular verb was."},
+      {"parts": ["Her parents", "were born", "in Ankara", "in 1985"], "answer": "Her parents were born in Ankara in 1985", "hint": "Çoğul özneyle were; yıldan önce in kullan.", "explanation": "Parents is plural, so the passive past form is were born."},
+      {"parts": ["Duru", "used to visit", "the centre", "for sports"], "answer": "Duru used to visit the centre for sports", "hint": "Used to + yalın fiil, sonra yer ve amaç gelir.", "explanation": "Used to visit describes her old repeated purpose."}
+    ],
+    "quizzes": {
+      "1. Past Events and Backgrounds": [
+        {"id": "p1", "prompt": "Mert ___ home when it started to rain.", "options": ["was walking", "walked was", "is walking yesterday"], "answer": "was walking", "explanation": "The walking was already in progress when the rain began."},
+        {"id": "p2", "prompt": "The lights ___ while the students were working.", "options": ["went out", "were go out", "goes out yesterday"], "answer": "went out", "explanation": "Went out is the short completed event that interrupts the work."},
+        {"id": "p3", "prompt": "While Ece was reading, her brother ___ the door.", "options": ["opened", "was open", "opening"], "answer": "opened", "explanation": "Opened is the completed action during the longer reading activity."},
+        {"id": "p4", "prompt": "At nine o'clock, we ___ for the missing keys.", "options": ["were looking", "looked are", "was look"], "answer": "were looking", "explanation": "A precise past time shows the search was in progress; we takes were."},
+        {"id": "p5", "prompt": "Duru visited the centre every summer before she moved. Which sentence keeps that meaning?", "options": ["Duru used to visit the centre every summer", "Duru use visit the centre now", "Duru was visit the centre tomorrow"], "answer": "Duru used to visit the centre every summer", "explanation": "Used to + base verb expresses the repeated earlier routine."},
+        {"id": "p6", "prompt": "Bora did not enjoy reading before, but now he does.", "options": ["Bora didn't use to enjoy reading", "Bora didn't used to enjoy reading", "Bora not used enjoy reading"], "answer": "Bora didn't use to enjoy reading", "explanation": "After didn't, use to and enjoy remain in base form."}
+      ],
+      "2. Pronouns in Context": [
+        {"id": "n1", "prompt": "A person knocked, but we do not know who it was.", "options": ["Someone knocked", "Something knocked", "Nothing knocked"], "answer": "Someone knocked", "explanation": "Someone refers to an unidentified person in an affirmative sentence."},
+        {"id": "n2", "prompt": "You want to know whether a person heard the noise.", "options": ["Did anyone hear the noise?", "Did nothing hear the noise?", "Something heard anyone?"], "answer": "Did anyone hear the noise?", "explanation": "Anyone is natural in a question about an unknown person."},
+        {"id": "n3", "prompt": "The room was empty; not a single person was inside.", "options": ["No one was inside", "Anyone was inside", "Something was inside"], "answer": "No one was inside", "explanation": "No one already carries the negative meaning for people."},
+        {"id": "n4", "prompt": "An unidentified object moved behind the box.", "options": ["Something moved", "Someone moved", "No one moved"], "answer": "Something moved", "explanation": "Something refers to an unidentified thing."},
+        {"id": "n5", "prompt": "We checked every shelf but did not find an object.", "options": ["We didn't find anything", "We didn't find nothing", "We found anyone"], "answer": "We didn't find anything", "explanation": "Anything follows the negative verb didn't find."},
+        {"id": "n6", "prompt": "There was no damage after the box fell.", "options": ["Nothing was damaged", "Nothing were damaged", "Anyone was damaged"], "answer": "Nothing was damaged", "explanation": "Nothing is a singular subject, so it takes was."}
+      ],
+      "3. Clear Sentence Structure": [
+        {"id": "s1", "prompt": "You want to report the finder, object, place and time clearly.", "options": ["Ece found a key under the shelf yesterday", "Yesterday a key Ece under found shelf", "Found Ece yesterday key shelf"], "answer": "Ece found a key under the shelf yesterday", "explanation": "The clear order is subject, verb, object, place and time."},
+        {"id": "s2", "prompt": "Ada's mother and father were both born in Ankara.", "options": ["Her parents were born in Ankara", "Her parent was born in Ankara", "Her parents was born Ankara"], "answer": "Her parents were born in Ankara", "explanation": "Parents is plural and takes were."},
+        {"id": "s3", "prompt": "Mert's birth year is 2013.", "options": ["Mert was born in 2013", "Mert born on 2013", "Mert was born at 2013"], "answer": "Mert was born in 2013", "explanation": "Years take the preposition in."},
+        {"id": "s4", "prompt": "No object changed during the test.", "options": ["Nothing changed during the test", "Changed nothing during test it", "Nothing change during the test"], "answer": "Nothing changed during the test", "explanation": "Nothing is the subject and changed is the completed past verb."},
+        {"id": "s5", "prompt": "A person left a message near the computer, but the person is unknown.", "options": ["Someone left a message near the computer", "Left someone near computer message", "Something left a person"], "answer": "Someone left a message near the computer", "explanation": "Someone works as the subject before the verb left."},
+        {"id": "s6", "prompt": "Duru's reading was in progress when the call happened.", "options": ["Duru was reading when the phone rang", "Duru read when the phone was ring", "When rang the phone Duru reading"], "answer": "Duru was reading when the phone rang", "explanation": "Past continuous gives the background and past simple gives the shorter event."}
+      ]
+    },
+    "exam": {
+      "title": "Reading and Grammar Revision",
+      "intro": "Bu prova uzun metinde kanıt bulmayı, geçmiş olayları doğru zamanla anlatmayı, belirsiz zamir seçmeyi ve cümle ögelerini doğru sıraya koymayı ölçer.",
+      "formats": [
+        {
+          "id": "highlighted-reading-vocabulary",
+          "type": "written-answer",
+          "kicker": "Reading vocabulary",
+          "title": "Vurgulanan kelimeyi anlamıyla eşleştir",
+          "instructions": "Metindeki beş sarı kelimeden doğru olanı açıklamanın yanına yaz.",
+          "passage": [{"parts": [
+            {"text": "While the class was working, a folder "}, {"text": "disappeared", "highlight": true}, {"text": " from the table. The room became "}, {"text": "quiet", "highlight": true}, {"text": " as everyone began to "}, {"text": "search", "highlight": true}, {"text": " for it. Arda "}, {"text": "noticed", "highlight": true}, {"text": " a blue corner beside the printer. When the teacher explained that she had moved the folder away from a wet table, the students felt "}, {"text": "relieved", "highlight": true}, {"text": "."}
+          ]}],
+          "items": [
+            {"id": "v1", "prompt": "could no longer be seen or found", "answer": "disappeared", "explanation": "The folder was no longer on the table."},
+            {"id": "v2", "prompt": "making very little or no sound", "answer": "quiet", "explanation": "The room had little sound while everyone focused."},
+            {"id": "v3", "prompt": "look carefully for something missing", "answer": "search", "explanation": "The students searched because they wanted to find the folder."},
+            {"id": "v4", "prompt": "saw or became aware of a detail", "answer": "noticed", "explanation": "Arda became aware of the blue corner."},
+            {"id": "v5", "prompt": "less worried after learning the truth", "answer": "relieved", "explanation": "The explanation removed the students' worry."}
+          ]
+        },
+        {
+          "id": "open-past-reading",
+          "type": "open-ended",
+          "kicker": "A strange sound · Open response",
+          "title": "Metni kanıtla cevapla",
+          "instructions": "Cevabını metindeki ayrıntıyla destekle. Model cevap olası doğru cevaplardan biridir.",
+          "passage": [
+            "On Friday evening, Leyla was helping her parents clean an old family apartment. Her father was moving chairs while her mother was washing cups in the kitchen. Leyla used to visit the apartment every summer, but the family had not used it for several years.",
+            "While Leyla was checking a cupboard, she heard something under the lowest shelf. She called her parents, but no one came immediately because they were both working in other rooms. Leyla waited quietly and asked whether anyone could hear her.",
+            "A moment later, her father entered the room. They looked under the shelf and found a small clock inside a paper bag. Someone had forgotten to turn off its alarm. Nothing was broken, and the family continued cleaning after they switched the clock off."
+          ],
+          "items": [
+            {"id": "o1", "prompt": "What was Leyla doing on Friday evening?", "answer": "She was helping her parents clean an old apartment.", "explanation": "The first sentence gives her ongoing activity."},
+            {"id": "o2", "prompt": "What were Leyla's parents doing?", "answer": "Her father was moving chairs and her mother was washing cups.", "explanation": "Both background actions appear in the first paragraph."},
+            {"id": "o3", "prompt": "Where did Leyla hear something?", "answer": "She heard it under the lowest cupboard shelf.", "explanation": "The second paragraph gives the exact place."},
+            {"id": "o4", "prompt": "Why did no one come immediately?", "answer": "Her parents were working in other rooms.", "explanation": "Their ongoing tasks explain the delay."},
+            {"id": "o5", "prompt": "What caused the sound?", "answer": "A clock inside a paper bag was ringing.", "explanation": "The clock's alarm was the source of the noise."}
+          ]
+        },
+        {
+          "id": "past-form-gaps",
+          "type": "written-answer",
+          "kicker": "Past forms in context",
+          "title": "Boşluğa doğru fiil biçimini yaz",
+          "instructions": "Tamamlanan olay, devam eden eylem veya eski alışkanlığa göre doğru biçimi yaz.",
+          "items": [
+            {"id": "g1", "prompt": "Mina ___ the dishes when the phone rang. (wash)", "answer": "was washing", "explanation": "The washing was in progress when the call happened."},
+            {"id": "g2", "prompt": "The lights ___ while we were studying. (go out)", "answer": "went out", "explanation": "Went out is the short completed event."},
+            {"id": "g3", "prompt": "The children ___ for a key at nine o'clock. (look)", "answer": "were looking", "explanation": "Children is plural, so the ongoing past form is were looking."},
+            {"id": "g4", "prompt": "Ece ___ every summer before her family moved. (visit)", "answer": "used to visit", "explanation": "Used to visit describes the old repeated routine."},
+            {"id": "g5", "prompt": "Bora ___ reading, but now he reads daily. (not enjoy)", "answer": "didn't use to enjoy", "explanation": "After didn't, use to and enjoy stay in base form."},
+            {"id": "g6", "prompt": "While Arda was checking the list, Ece ___ the poster. (finish)", "answer": "finished", "explanation": "Finished is the completed event during Arda's longer action."}
+          ]
+        },
+        {
+          "id": "pronoun-matching",
+          "type": "match-halves",
+          "kicker": "People and things",
+          "title": "Cümlelerin iki yarısını eşleştir",
+          "instructions": "Belirsiz zamirin anlamını tek ve doğal biçimde tamamlayan ikinci yarıyı seç.",
+          "options": [
+            {"id": "m-a", "text": "left a note beside the computer."},
+            {"id": "m-b", "text": "hear the strange sound?"},
+            {"id": "m-c", "text": "was waiting in the empty hall."},
+            {"id": "m-d", "text": "moved behind the storage box."},
+            {"id": "m-e", "text": "under the wet table."},
+            {"id": "m-f", "text": "was damaged after the box fell."}
+          ],
+          "items": [
+            {"id": "m1", "prompt": "Someone", "answer": "m-a", "answerText": "left a note beside the computer.", "explanation": "Someone is the unknown person who performed the action."},
+            {"id": "m2", "prompt": "Did anyone", "answer": "m-b", "answerText": "hear the strange sound?", "explanation": "Anyone is natural in a question about an unknown person."},
+            {"id": "m3", "prompt": "No one", "answer": "m-c", "answerText": "was waiting in the empty hall.", "explanation": "No one means there was not a single person there."},
+            {"id": "m4", "prompt": "Something", "answer": "m-d", "answerText": "moved behind the storage box.", "explanation": "Something refers to an unidentified thing."},
+            {"id": "m5", "prompt": "We didn't find anything", "answer": "m-e", "answerText": "under the wet table.", "explanation": "Anything follows the negative verb didn't find."},
+            {"id": "m6", "prompt": "Nothing", "answer": "m-f", "answerText": "was damaged after the box fell.", "explanation": "Nothing is singular and takes was."}
+          ]
+        },
+        {
+          "id": "story-word-list",
+          "type": "written-answer",
+          "kicker": "A classroom mystery",
+          "title": "Kelime listesinden metni tamamla",
+          "instructions": "Her kelime veya ifadeyi bir kez kullan. Listede bir fazla seçenek var.",
+          "wordBank": ["was checking", "rang", "someone", "anything", "nothing", "under", "parents"],
+          "items": [
+            {"id": "c1", "prompt": "Ece ___ the project list when the alarm sounded.", "answer": "was checking", "explanation": "The checking was already in progress."},
+            {"id": "c2", "prompt": "The classroom phone ___ at ten o'clock.", "answer": "rang", "explanation": "Rang is the completed past form of ring."},
+            {"id": "c3", "prompt": "___ had left a blue bag beside the printer.", "answer": "someone", "explanation": "Someone is the unknown person who left the bag."},
+            {"id": "c4", "prompt": "The students didn't find ___ inside it.", "answer": "anything", "explanation": "Anything follows the negative verb didn't find."},
+            {"id": "c5", "prompt": "They looked ___ the shelf for another bag.", "answer": "under", "explanation": "Under gives the location below the shelf."},
+            {"id": "c6", "prompt": "In the end, ___ was missing from the classroom.", "answer": "nothing", "explanation": "Nothing means that no object was missing."}
+          ]
+        },
+        {
+          "id": "correct-mistakes",
+          "type": "written-answer",
+          "kicker": "Past, pronouns and order",
+          "title": "Cümledeki tek hatayı düzelt",
+          "instructions": "Her cümleyi bağlama uygun ve dilbilgisel olarak doğru biçimde yeniden yaz.",
+          "items": [
+            {"id": "e1", "prompt": "Mina were washing the dishes when I called.", "answer": "Mina was washing the dishes when I called", "explanation": "Mina is singular, so the past continuous auxiliary is was."},
+            {"id": "e2", "prompt": "The lights were go out while we studied.", "answer": "The lights went out while we were studying", "explanation": "Went out is the completed event; were studying is the background action."},
+            {"id": "e3", "prompt": "We didn't find nothing under the chair.", "answer": "We didn't find anything under the chair", "explanation": "After a negative verb, anything avoids a double negative."},
+            {"id": "e4", "prompt": "Nothing were damaged in the room.", "answer": "Nothing was damaged in the room", "explanation": "Nothing is a singular subject and takes was."},
+            {"id": "e5", "prompt": "Her parent were born in Ankara in 1985.", "answer": "Her parents were born in Ankara in 1985", "explanation": "Two people require parents, which correctly takes were."},
+            {"id": "e6", "prompt": "Yesterday under the shelf found Ece a key.", "answer": "Ece found a key under the shelf yesterday", "explanation": "The clear order is subject, verb, object, place and time."},
+            {"id": "e7", "prompt": "Mert was born on 2013.", "answer": "Mert was born in 2013", "explanation": "Calendar years take the preposition in."}
+          ]
+        }
+      ]
+    }
+  }
+}
