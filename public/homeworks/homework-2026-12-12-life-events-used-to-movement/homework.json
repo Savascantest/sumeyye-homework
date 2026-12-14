@@ -1,0 +1,252 @@
+{
+  "id": "homework-2026-12-12-life-events-used-to-movement",
+  "date": "2026-12-12",
+  "cycleDate": "2026-12-07",
+  "lessonDate": "2026-12-12",
+  "dateLabel": "12 Aralık 2026",
+  "student": "Miray",
+  "title": "Life Events, Used To ve Movement Revision",
+  "subtitle": "Hayat olaylarını, geçmiş alışkanlıkları ve hareket edatlarını günlük bağlamlarda tekrar et.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn", "read", "sort", "order", "quiz", "exam"],
+  "game": {
+    "learn": [
+      {
+        "id": "life-event-phrases",
+        "shortTitle": "Life events",
+        "title": "Hayat yolculuğunu doğru ifadelerle anlat",
+        "intro": "İfadeyi tek kelime olarak değil, birlikte kullanılan bir kalıp olarak öğren: go to college, pass exams, find a job, earn a living ve become successful.",
+        "cards": [
+          {"title": "go to college", "text": "Liseden sonra üniversite eğitimi almaya başlamak.", "examples": ["Deniz went to college in another city.", "She wants to go to college after school."]},
+          {"title": "pass exams", "text": "Sınavlarda gerekli başarıyı göstermek.", "examples": ["He studied regularly and passed his exams.", "You need to pass the final exam."]},
+          {"title": "find a job", "text": "Çalışabileceğin bir iş bulmak.", "examples": ["Mert found a job at a bookshop.", "She hopes to find a job near home."]},
+          {"title": "earn a living", "text": "Yaşam masraflarını karşılayacak para kazanmak.", "examples": ["Ada earns a living as a designer.", "He repairs bicycles to earn a living."]},
+          {"title": "become successful", "text": "Zamanla başarılı bir duruma gelmek.", "examples": ["The young chef became successful after years of practice.", "Patience helped her become successful."]}
+        ]
+      },
+      {
+        "id": "used-to-contrast",
+        "shortTitle": "Used to",
+        "title": "Geçmiş alışkanlık ile bugünü karşılaştır",
+        "intro": "Used to + fiilin yalın hâli geçmişte düzenli olan ama artık geçerli olmayan durumu anlatır. Olumsuz ve soruda did olduğu için use to kullanılır.",
+        "cards": [
+          {"title": "Olumlu", "text": "Özne + used to + base verb", "examples": ["I used to watch TV every evening.", "Ece used to walk to school."]},
+          {"title": "Olumsuz", "text": "Özne + didn't use to + base verb", "examples": ["I didn't use to eat breakfast.", "Arda didn't use to enjoy reading."]},
+          {"title": "Soru", "text": "Did + özne + use to + base verb?", "examples": ["Did you use to live here?", "Did Mina use to play chess?"]},
+          {"title": "Şimdiyle bağla", "text": "But now ile geçmiş alışkanlığın değiştiğini açıkça göster.", "examples": ["I used to stay up late, but now I sleep early.", "He didn't use to cook, but now he makes dinner."]}
+        ]
+      },
+      {
+        "id": "movement-prepositions",
+        "shortTitle": "Movement",
+        "title": "Hareketin yolunu görselleştir",
+        "intro": "Fiilin ardından gelen edat, hareketin bir engelin üstünden mi, bir alanın içine mi, boyunca mı yoksa bir tarafından diğerine mi olduğunu gösterir.",
+        "cards": [
+          {"title": "over / under", "text": "Bir engelin üstünden veya altından geçiş.", "examples": ["The ball flew over the wall.", "The cat ran under the table."]},
+          {"title": "into / out of", "text": "Bir alanın içine giriş veya içinden dışarı çıkış.", "examples": ["She walked into the library.", "They came out of the cinema."]},
+          {"title": "towards", "text": "Bir hedefin yönüne doğru hareket.", "examples": ["The dog ran towards its owner.", "We walked towards the station."]},
+          {"title": "along / across", "text": "Along bir çizgi veya yol boyunca; across bir taraftan diğer tarafa geçiştir.", "examples": ["We cycled along the river.", "She swam across the pool."]}
+        ]
+      }
+    ],
+    "read": {
+      "title": "A New Route for Selin",
+      "instructions": "Selin'in eğitim, iş ve günlük yolculuk değişimini gösteren beş cümleye dokun.",
+      "selectionExplanation": "Seçilen cümleler eğitim, iş, geçim, başarı ve değişen ulaşım alışkanlığını doğrudan gösteriyor.",
+      "tokens": [
+        {"id": "1", "text": "Selin grew up in a small town near the mountains. ", "target": false},
+        {"id": "2", "text": "She used to walk along a narrow road to school every morning. ", "target": true},
+        {"id": "3", "text": "After she passed her final exams, she went to college in a larger city. ", "target": true},
+        {"id": "4", "text": "Her college library stood across the road from a quiet park. ", "target": false},
+        {"id": "5", "text": "Selin studied food science and found a job at a small bakery after graduation. ", "target": true},
+        {"id": "6", "text": "At first, she travelled into the city by bus. ", "target": false},
+        {"id": "7", "text": "She earned a living by developing healthy bread recipes for local cafés. ", "target": true},
+        {"id": "8", "text": "On weekends, she often walked towards the old market to buy fresh fruit. ", "target": false},
+        {"id": "9", "text": "Three years later, Selin became successful and opened her own fictional bakery. ", "target": true},
+        {"id": "10", "text": "She no longer takes the bus because she now cycles across the bridge to work. ", "target": false}
+      ],
+      "questions": [
+        {"id": "r1", "prompt": "What did Selin do after she passed her final exams?", "options": ["She went to college", "She opened a bakery immediately", "She stopped studying"], "answer": "She went to college", "explanation": "The text places college directly after her final exams."},
+        {"id": "r2", "prompt": "How did Selin earn a living before opening her own bakery?", "options": ["She developed bread recipes", "She drove a school bus", "She sold mountain maps"], "answer": "She developed bread recipes", "explanation": "Her recipe work for local cafés paid her living costs."},
+        {"id": "r3", "prompt": "Which sentence describes Selin's old school routine?", "options": ["She used to walk along a narrow road", "She cycles across a bridge", "She drives towards the market"], "answer": "She used to walk along a narrow road", "explanation": "Used to marks the earlier repeated route to school."},
+        {"id": "r4", "prompt": "How does Selin travel to work now?", "options": ["She cycles across a bridge", "She walks under a tunnel", "She takes the same school road"], "answer": "She cycles across a bridge", "explanation": "The final sentence contrasts her current bicycle route with the old bus journey."},
+        {"id": "r5", "prompt": "What shows that Selin became successful?", "options": ["She opened her own bakery", "She bought fruit at the market", "She visited the library"], "answer": "She opened her own bakery", "explanation": "Opening the bakery is the concrete result of her professional progress."}
+      ],
+      "extra": {
+        "title": "From a Quiet Village to a Busy Workshop",
+        "instructions": "Metni oku; geçmiş alışkanlık, hayat olayı ve hareket yolunu birlikte düşün.",
+        "paragraphs": [
+          "Kerem used to live in a village where most people worked on farms. He didn't use to enjoy long journeys, so he spent his free time repairing small machines at home. After he passed his school exams, his science teacher encouraged him to go to college and study engineering.",
+          "The college was on the other side of a wide river. Every weekday, Kerem walked towards the station, went into the underground passage and came out of it beside the river. He then travelled across the bridge by bus. The route seemed difficult at first, but it soon became familiar.",
+          "After graduation, Kerem found a job in a workshop that repaired farming equipment. He earned a living by solving practical problems for local families. Over time, he became successful and trained new workers. He now drives to work, but he still walks along the river on Sundays because it reminds him of his college years."
+        ],
+        "questions": [
+          {"id": "er1", "prompt": "Why did Kerem repair machines at home?", "options": ["He disliked long journeys and enjoyed practical work", "His college required it", "The workshop paid him"], "answer": "He disliked long journeys and enjoyed practical work", "explanation": "The first paragraph connects his old preference with the home activity."},
+          {"id": "er2", "prompt": "What encouraged Kerem to go to college?", "options": ["His science teacher", "A bus driver", "A new worker"], "answer": "His science teacher", "explanation": "The teacher directly encouraged the engineering path."},
+          {"id": "er3", "prompt": "Where did Kerem go after entering the underground passage?", "options": ["He came out beside the river", "He stayed under the college", "He returned to the village"], "answer": "He came out beside the river", "explanation": "The route uses into and out of to show entrance and exit."},
+          {"id": "er4", "prompt": "How did Kerem earn a living after graduation?", "options": ["He repaired farming equipment", "He taught science at college", "He sold bus tickets"], "answer": "He repaired farming equipment", "explanation": "His workshop job provided his income."},
+          {"id": "er5", "prompt": "Why does Kerem still walk along the river?", "options": ["It reminds him of college", "The bridge is closed", "He cannot drive"], "answer": "It reminds him of college", "explanation": "The final sentence gives this personal reason."}
+        ]
+      }
+    },
+    "sort": [
+      {"text": "Derya completed university after four years of study.", "type": "life event", "choices": ["life event", "past habit", "movement"], "explanation": "Completing university is a major life event."},
+      {"text": "I watched cartoons every morning when I was six.", "type": "past habit", "choices": ["life event", "past habit", "movement"], "explanation": "A repeated activity in an earlier period is a past habit."},
+      {"text": "The cyclist went through the gate and towards the park.", "type": "movement", "choices": ["life event", "past habit", "movement"], "explanation": "Towards describes the direction of physical movement."},
+      {"text": "Bora got his first job at a hotel.", "type": "life event", "choices": ["life event", "past habit", "movement"], "explanation": "Finding a first job is a life event."},
+      {"text": "Ece didn't eat breakfast before school in the past.", "type": "past habit", "choices": ["life event", "past habit", "movement"], "explanation": "The sentence describes a repeated past routine that was absent."},
+      {"text": "The child jumped over the puddle.", "type": "movement", "choices": ["life event", "past habit", "movement"], "explanation": "Over shows movement above an obstacle."},
+      {"text": "Ada opened her own design studio after years of practice.", "type": "life event", "choices": ["life event", "past habit", "movement"], "explanation": "Opening a studio marks professional progress."},
+      {"text": "We walked along the beach every summer.", "type": "movement", "choices": ["life event", "past habit", "movement"], "explanation": "Along identifies the path followed beside the beach."}
+    ],
+    "order": [
+      {"parts": ["Selin", "used to walk", "to school every morning"], "answer": "Selin used to walk to school every morning", "hint": "Kişi, used to + fiil ve zaman sırasını izle.", "explanation": "Used to walk expresses Selin's repeated past routine."},
+      {"parts": ["I", "didn't use to enjoy", "long journeys"], "answer": "I didn't use to enjoy long journeys", "hint": "Didn't sonrasında use to ve yalın fiil gelir.", "explanation": "The negative pattern is didn't use to + base verb."},
+      {"parts": ["Did Kerem", "use to repair", "machines at home"], "answer": "Did Kerem use to repair machines at home", "hint": "Soru Did ile başlar; use to yalın kalır.", "explanation": "Did carries the past form, so use remains unchanged."},
+      {"parts": ["The cat", "ran under", "the garden table"], "answer": "The cat ran under the garden table", "hint": "Hareket eden özne, fiil, yön ve yer sırasını kullan.", "explanation": "Under shows movement below the table."},
+      {"parts": ["We", "walked along", "the river after lunch"], "answer": "We walked along the river after lunch", "hint": "Along'dan sonra izlenen çizgi veya yol gelir.", "explanation": "Along shows movement following the river's direction."},
+      {"parts": ["After college", "Mert found", "a job near home"], "answer": "After college Mert found a job near home", "hint": "Zaman ifadesi, özne, fiil ve nesne sırasını izle.", "explanation": "Found a job is the correct life-event phrase in the past."}
+    ],
+    "quizzes": {
+      "1. Life Events in Context": [
+        {"id": "l1", "prompt": "Zeynep finished high school and began studying architecture at university. What did she do?", "options": ["She went to college", "She earned a living", "She came out of school"], "answer": "She went to college", "explanation": "Beginning university education means going to college."},
+        {"id": "l2", "prompt": "Ali received the required score in every final test. What did he do?", "options": ["He passed his exams", "He found a job", "He walked across"], "answer": "He passed his exams", "explanation": "Receiving the required scores means passing the exams."},
+        {"id": "l3", "prompt": "Mina applied to three cafés and one hired her. What happened?", "options": ["She found a job", "She went under a bridge", "She left college"], "answer": "She found a job", "explanation": "Being hired after applying means she found a job."},
+        {"id": "l4", "prompt": "Emir pays his rent and food costs with money from repairing phones. What does he do?", "options": ["He earns a living", "He passes a road", "He goes to college"], "answer": "He earns a living", "explanation": "The repair work provides the money for his daily needs."},
+        {"id": "l5", "prompt": "After years of practice, Duru's small bakery became popular across the city. What happened to Duru?", "options": ["She became successful", "She went out of the bakery", "She failed every exam"], "answer": "She became successful", "explanation": "The bakery's growth shows professional success."},
+        {"id": "l6", "prompt": "Arda completed university studies last June. Which event fits?", "options": ["He graduated from college", "He walked towards college", "He used to apply"], "answer": "He graduated from college", "explanation": "Completing a university programme is graduating from college."}
+      ],
+      "2. Past Habits": [
+        {"id": "u1", "prompt": "Ece watched cartoons every evening as a child, but she does not now.", "options": ["Ece used to watch cartoons", "Ece use to watches cartoons", "Ece is watching cartoons yesterday"], "answer": "Ece used to watch cartoons", "explanation": "Used to + base verb describes the repeated past habit that changed."},
+        {"id": "u2", "prompt": "Mert never ate breakfast before school in the past, but now he does.", "options": ["Mert didn't use to eat breakfast", "Mert didn't used to eat breakfast", "Mert not use eat breakfast"], "answer": "Mert didn't use to eat breakfast", "explanation": "After didn't, use to and the base verb stay unchanged."},
+        {"id": "u3", "prompt": "You want to ask Ada about an old reading habit.", "options": ["Did you use to read every night?", "Did you used to read every night?", "Used you read every night?"], "answer": "Did you use to read every night?", "explanation": "Did carries the past meaning, so the phrase is use to read."},
+        {"id": "u4", "prompt": "Bora cycled to work before he moved closer, but now he walks.", "options": ["Bora used to cycle to work", "Bora uses cycle to work", "Bora did used to cycle"], "answer": "Bora used to cycle to work", "explanation": "The affirmative past habit takes used to + base verb."},
+        {"id": "u5", "prompt": "Selin disliked cooking before, but now she prepares dinner every day.", "options": ["Selin didn't use to enjoy cooking", "Selin didn't used to enjoyed cooking", "Selin not enjoy cooking before"], "answer": "Selin didn't use to enjoy cooking", "explanation": "Didn't use to clearly contrasts the earlier preference with now."},
+        {"id": "u6", "prompt": "Kerem asks whether his grandfather lived in this town long ago.", "options": ["Did he use to live here?", "Did he used to lived here?", "He use to live here?"], "answer": "Did he use to live here?", "explanation": "The question form uses Did + subject + use to + base verb."}
+      ],
+      "3. Movement Routes": [
+        {"id": "m1", "prompt": "The basketball went above the garden wall and landed outside.", "options": ["over", "under", "along"], "answer": "over", "explanation": "Over shows movement above an obstacle."},
+        {"id": "m2", "prompt": "The children entered the classroom from the corridor.", "options": ["into", "out of", "across"], "answer": "into", "explanation": "Into shows movement from outside to inside."},
+        {"id": "m3", "prompt": "After the film, everyone left the cinema.", "options": ["out of", "towards", "under"], "answer": "out of", "explanation": "Out of shows movement from inside to outside."},
+        {"id": "m4", "prompt": "The dog saw its owner and ran in her direction.", "options": ["towards", "along", "into"], "answer": "towards", "explanation": "Towards gives the destination direction."},
+        {"id": "m5", "prompt": "We followed the river path for two kilometres.", "options": ["along", "across", "over"], "answer": "along", "explanation": "Along shows movement following a line or path."},
+        {"id": "m6", "prompt": "The swimmer moved from one side of the pool to the other.", "options": ["across", "under", "out of"], "answer": "across", "explanation": "Across shows movement from one side to the other."},
+        {"id": "m7", "prompt": "The kitten moved below the chair to hide.", "options": ["under", "over", "towards"], "answer": "under", "explanation": "Under shows movement below an object."}
+      ]
+    },
+    "exam": {
+      "title": "Life Journey and Movement Revision",
+      "intro": "Bu prova hayat olaylarını bağlamdan seçmeyi, used to ile geçmiş alışkanlığı kurmayı ve hareket yolunu doğru edatla anlatmayı ölçer.",
+      "formats": [
+        {
+          "id": "highlighted-life-vocabulary",
+          "type": "written-answer",
+          "kicker": "Life-event vocabulary",
+          "title": "Vurgulanan ifadeyi anlamıyla eşleştir",
+          "instructions": "Metindeki beş sarı ifadeden doğru olanı açıklamanın yanına yaz.",
+          "passage": [{"parts": [
+            {"text": "Nehir worked hard to "}, {"text": "pass her exams", "highlight": true}, {"text": ". She then decided to "}, {"text": "go to college", "highlight": true}, {"text": " and study graphic design. After graduation, she managed to "}, {"text": "find a job", "highlight": true}, {"text": " at a small studio. She now "}, {"text": "earns a living", "highlight": true}, {"text": " by designing book covers. Her careful work helped her "}, {"text": "become successful", "highlight": true}, {"text": " and lead a creative team."}
+          ]}],
+          "items": [
+            {"id": "v1", "prompt": "receive the required score in tests", "answer": "pass her exams", "explanation": "Passing exams means reaching the required result."},
+            {"id": "v2", "prompt": "begin university education", "answer": "go to college", "explanation": "Going to college begins the university stage."},
+            {"id": "v3", "prompt": "get paid work", "answer": "find a job", "explanation": "Finding a job means obtaining employment."},
+            {"id": "v4", "prompt": "make enough money for daily needs", "answer": "earns a living", "explanation": "The design work provides Nehir's income."},
+            {"id": "v5", "prompt": "reach a strong result after effort", "answer": "become successful", "explanation": "Her progress to team leader shows success."}
+          ]
+        },
+        {
+          "id": "open-route-reading",
+          "type": "open-ended",
+          "kicker": "Past and present journey",
+          "title": "Metni kanıtla cevapla",
+          "instructions": "Her cevabı metindeki ayrıntıyla destekle. Model cevap olası doğru cevaplardan biridir.",
+          "passage": [
+            "As a child, Can used to spend every afternoon in his uncle's repair shop. He didn't use to understand the machines, but he enjoyed watching the workers solve problems. After he passed his school exams, he went to college to study engineering.",
+            "Can's daily route included several kinds of movement. He walked along a busy street, went into the station and travelled across the river by train. After leaving the train, he walked towards the engineering building and passed under a glass bridge.",
+            "Can later found a job at a company that makes safety equipment. He earns a living by testing new products and has become successful as a project leader. He drives to work now, but he still visits his uncle's shop once a month."
+          ],
+          "items": [
+            {"id": "o1", "prompt": "Where did Can spend his afternoons as a child?", "answer": "He spent them in his uncle's repair shop.", "explanation": "The first sentence gives the place and routine."},
+            {"id": "o2", "prompt": "Why did Can go to college?", "answer": "He went to college to study engineering.", "explanation": "The final sentence of the first paragraph states the purpose."},
+            {"id": "o3", "prompt": "How did Can cross the river?", "answer": "He travelled across it by train.", "explanation": "Across describes the train's route from one river side to the other."},
+            {"id": "o4", "prompt": "How does Can earn a living now?", "answer": "He tests new safety products.", "explanation": "His product-testing job provides his income."},
+            {"id": "o5", "prompt": "What old place does Can still visit?", "answer": "He still visits his uncle's repair shop.", "explanation": "The last sentence shows this connection with his past."}
+          ]
+        },
+        {
+          "id": "used-to-gaps",
+          "type": "written-answer",
+          "kicker": "Past habits in context",
+          "title": "Boşluğa doğru fiil biçimini yaz",
+          "instructions": "Parantezdeki fiili ve cümlenin olumlu, olumsuz veya soru yapısını kullan.",
+          "items": [
+            {"id": "g1", "prompt": "Mina ___ cartoons every evening, but now she reads. (watch)", "answer": "used to watch", "explanation": "The affirmative past habit is used to + base verb."},
+            {"id": "g2", "prompt": "Arda ___ breakfast before school, but now he does. (not eat)", "answer": "didn't use to eat", "explanation": "After didn't, use to and eat remain in base form."},
+            {"id": "g3", "prompt": "___ to school by bus? (you / travel)", "answer": "Did you use to travel", "explanation": "The question begins with Did, followed by subject and use to."},
+            {"id": "g4", "prompt": "Selin ___ near the river before moving to the city. (live)", "answer": "used to live", "explanation": "Used to live describes the earlier state that changed."},
+            {"id": "g5", "prompt": "Kerem ___ long journeys, but now he travels for work. (not enjoy)", "answer": "didn't use to enjoy", "explanation": "The negative past preference takes didn't use to enjoy."},
+            {"id": "g6", "prompt": "___ dinner for the family? (Ece / cook)", "answer": "Did Ece use to cook", "explanation": "Did carries the past marking, so use and cook stay unchanged."}
+          ]
+        },
+        {
+          "id": "movement-matching",
+          "type": "match-halves",
+          "kicker": "Movement paths",
+          "title": "Cümlelerin iki yarısını eşleştir",
+          "instructions": "Hareket yolunu doğal ve tek biçimde tamamlayan ikinci yarıyı seç.",
+          "options": [
+            {"id": "m-a", "text": "over the low garden wall."},
+            {"id": "m-b", "text": "into the library before it rained."},
+            {"id": "m-c", "text": "out of the cinema after the film."},
+            {"id": "m-d", "text": "towards the station entrance."},
+            {"id": "m-e", "text": "along the river path."},
+            {"id": "m-f", "text": "across the swimming pool."}
+          ],
+          "items": [
+            {"id": "m1", "prompt": "The horse jumped", "answer": "m-a", "answerText": "over the low garden wall.", "explanation": "Over shows movement above the wall."},
+            {"id": "m2", "prompt": "We hurried", "answer": "m-b", "answerText": "into the library before it rained.", "explanation": "Into shows movement from outside to inside."},
+            {"id": "m3", "prompt": "The audience came", "answer": "m-c", "answerText": "out of the cinema after the film.", "explanation": "Out of shows the audience leaving an inside space."},
+            {"id": "m4", "prompt": "The travellers walked", "answer": "m-d", "answerText": "towards the station entrance.", "explanation": "Towards gives their destination direction."},
+            {"id": "m5", "prompt": "The cyclists rode", "answer": "m-e", "answerText": "along the river path.", "explanation": "Along follows the direction of the path."},
+            {"id": "m6", "prompt": "The athlete swam", "answer": "m-f", "answerText": "across the swimming pool.", "explanation": "Across shows movement from one side to the other."}
+          ]
+        },
+        {
+          "id": "life-event-word-list",
+          "type": "written-answer",
+          "kicker": "A changing life",
+          "title": "Kelime listesinden metni tamamla",
+          "instructions": "Her ifadeyi bir kez kullan. Listede bir fazla ifade var.",
+          "wordBank": ["pass exams", "go to college", "find a job", "earn a living", "become successful", "along", "across"],
+          "items": [
+            {"id": "c1", "prompt": "First, Lena studied hard to ___.", "answer": "pass exams", "explanation": "Studying hard prepared her for the required test results."},
+            {"id": "c2", "prompt": "After school, she decided to ___ and study art.", "answer": "go to college", "explanation": "Studying art after school starts the university stage."},
+            {"id": "c3", "prompt": "When she graduated, she hoped to ___ at a design studio.", "answer": "find a job", "explanation": "A studio position is employment."},
+            {"id": "c4", "prompt": "She now paints book covers to ___.", "answer": "earn a living", "explanation": "The work provides money for her daily needs."},
+            {"id": "c5", "prompt": "Years of careful practice helped her ___.", "answer": "become successful", "explanation": "The phrase describes reaching a strong professional result."},
+            {"id": "c6", "prompt": "Every morning, she walks ___ the canal path to work.", "answer": "along", "explanation": "Along shows movement following the canal path."}
+          ]
+        },
+        {
+          "id": "correct-mistakes",
+          "type": "written-answer",
+          "kicker": "Past habits and routes",
+          "title": "Cümledeki tek hatayı düzelt",
+          "instructions": "Her cümleyi bağlama uygun ve dilbilgisel olarak doğru biçimde yeniden yaz.",
+          "items": [
+            {"id": "e1", "prompt": "I used to watched TV every evening.", "answer": "I used to watch TV every evening", "explanation": "After used to, the main verb is the base form watch."},
+            {"id": "e2", "prompt": "Mert didn't used to eat breakfast.", "answer": "Mert didn't use to eat breakfast", "explanation": "Didn't carries the past marking, so use stays in base form."},
+            {"id": "e3", "prompt": "Did Ece used to live here?", "answer": "Did Ece use to live here", "explanation": "After Did and the subject, use to remains unchanged."},
+            {"id": "e4", "prompt": "The dog ran along its owner when it saw her.", "answer": "The dog ran towards its owner when it saw her", "explanation": "Towards shows movement in the owner's direction."},
+            {"id": "e5", "prompt": "We swam along the pool from one side to the other.", "answer": "We swam across the pool from one side to the other", "explanation": "Across is used for movement between two sides."},
+            {"id": "e6", "prompt": "Ada earns her living by repair bicycles.", "answer": "Ada earns her living by repairing bicycles", "explanation": "After by, the activity verb takes the -ing form."}
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -6,9 +6,9 @@ import test from 'node:test';
 const lessonId = 'homework-2026-12-06-classroom-life-learning-quiz';
 const lessonRoot = new URL(`../public/homeworks/${lessonId}/`, import.meta.url);
 
-test('6 December quiz activity is indexed without removing the earlier lesson', async () => {
+test('6 December quiz activity remains indexed without removing the earlier lesson', async () => {
   const index = JSON.parse(await readFile(new URL('../public/homeworks/index.json', import.meta.url), 'utf8'));
-  assert.equal(index.lessons[0].id, lessonId);
+  assert.ok(index.lessons.some((lesson) => lesson.id === lessonId));
   assert.ok(index.lessons.some((lesson) => lesson.id === 'homework-2026-12-05-founder-business-listening'));
 
   const homework = JSON.parse(await readFile(new URL('homework.json', lessonRoot), 'utf8'));
