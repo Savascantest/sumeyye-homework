@@ -1,0 +1,609 @@
+{
+  "id": "homework-2026-12-20-present-perfect-outdoor-experiences",
+  "date": "2026-12-20",
+  "cycleDate": "2026-12-14",
+  "lessonDate": "2026-12-20",
+  "dateLabel": "20 Aralık 2026",
+  "student": "Miray",
+  "title": "Present Perfect ve Outdoor Experiences",
+  "subtitle": "Deneyimleri, yeni tamamlanan işleri ve belirli geçmiş olayları açık hava etkinlikleriyle tekrar et.",
+  "policyVersion": "sumeyye-weekend-monday@1",
+  "templateContractVersion": "sumeyye-six-tab-interactive@1",
+  "assessmentPolicyVersion": "sumeyye-section-and-final-checks@1",
+  "authoringStandardVersion": "contextual-practice@1",
+  "sections": ["learn", "read", "sort", "order", "quiz", "exam"],
+  "game": {
+    "learn": [
+      {
+        "id": "present-perfect-form",
+        "shortTitle": "Form",
+        "title": "have / has + past participle",
+        "intro": "Present perfect, have veya has ile fiilin üçüncü hâlini birleştirir. I/you/we/they ile have; he/she/it ile has kullanılır.",
+        "cards": [
+          {
+            "title": "Olumlu",
+            "text": "Özne + have/has + past participle sırasını kullan.",
+            "examples": ["We have built a raft.", "Ece has ridden a horse."]
+          },
+          {
+            "title": "Olumsuz",
+            "text": "have not (haven't) veya has not (hasn't) kullan.",
+            "examples": ["I haven't tried rock climbing.", "Mert hasn't put up the tent."]
+          },
+          {
+            "title": "Soru",
+            "text": "Have/Has + özne + past participle sırasını kullan.",
+            "examples": ["Have you ever seen a wild animal?", "Has Ada finished the hike?"]
+          },
+          {
+            "title": "Sık kullanılan üçüncü hâller",
+            "text": "go–went–gone, see–saw–seen, ride–rode–ridden, swim–swam–swum, build–built–built, put–put–put",
+            "examples": ["They have gone camping.", "We have seen two deer."]
+          }
+        ]
+      },
+      {
+        "id": "present-perfect-use",
+        "shortTitle": "Usage",
+        "title": "Deneyim, yeni sonuç ve bitmemiş zaman",
+        "intro": "Zamanı önemli olmayan deneyimlerde, şu anki sonucu olan yeni olaylarda ve this week gibi henüz bitmemiş zamanlarda present perfect kullanılır.",
+        "cards": [
+          {
+            "title": "Deneyim",
+            "text": "Ne zaman olduğu söylenmeyen yaşam deneyimini anlatır.",
+            "examples": ["I have tried camping.", "Have you ever built a raft?"]
+          },
+          {
+            "title": "Yeni tamamlanan iş",
+            "text": "Eylem tamamlanmıştır ve sonucu şimdi önemlidir.",
+            "examples": ["We have packed our bags.", "She has just finished the map."]
+          },
+          {
+            "title": "Bitmemiş zaman",
+            "text": "This week, today ve recently gibi hâlâ devam eden zamanlarla kullanılabilir.",
+            "examples": ["We have hiked twice this week.", "I have recently joined the outdoor club."]
+          }
+        ]
+      },
+      {
+        "id": "past-simple-contrast",
+        "shortTitle": "Past contrast",
+        "title": "Belirli geçmiş zamanda past simple",
+        "intro": "Yesterday, last weekend veya in 2025 gibi bitmiş ve belirli bir zaman verildiğinde past simple kullanılır. Zaman belirtilmeyen deneyimde present perfect kullanılır.",
+        "cards": [
+          {
+            "title": "Zaman belirtilmiyor",
+            "text": "Deneyimin kendisi önemliyse present perfect seç.",
+            "examples": ["I have ridden a horse.", "She has never cooked over an open fire."]
+          },
+          {
+            "title": "Zaman belirtiliyor",
+            "text": "Bitmiş geçmiş zaman veriliyorsa past simple seç.",
+            "examples": ["I rode a horse last summer.", "She cooked over an open fire yesterday."]
+          },
+          {
+            "title": "Takip sorusu",
+            "text": "Önce deneyimi sor; ayrıntı zamanı gelince past simple'a geç.",
+            "examples": ["Have you ever gone hiking?", "Where did you go last time?"]
+          }
+        ]
+      },
+      {
+        "id": "just-already-yet",
+        "shortTitle": "just / already / yet",
+        "title": "Yeni ve beklenen eylemleri anlat",
+        "intro": "Just ve already genellikle have/has ile üçüncü hâlin arasına gelir. Yet soru ve olumsuz cümlelerin sonunda kullanılır.",
+        "cards": [
+          {
+            "title": "just",
+            "text": "Çok kısa süre önce tamamlanan eylem.",
+            "examples": ["We have just reached the campsite."]
+          },
+          {
+            "title": "already",
+            "text": "Beklenenden önce tamamlanmış eylem.",
+            "examples": ["Arda has already put up his tent."]
+          },
+          {
+            "title": "yet",
+            "text": "Henüz olup olmadığını sorar veya henüz olmadığını söyler; cümle sonunda gelir.",
+            "examples": ["Have you packed the food yet?", "I haven't found my torch yet."]
+          }
+        ]
+      }
+    ],
+    "read": {
+      "title": "The Saturday Adventure Club",
+      "instructions": "Deneyimleri, yeni sonuçları ve belirli geçmiş olayları gösteren altı cümleye dokun.",
+      "selectionExplanation": "Seçilen cümleler present perfect ile deneyim veya güncel sonuç, past simple ile belirli geçmiş zamanı açıkça gösteriyor.",
+      "tokens": [
+        {"id": "1", "text": "The Saturday Adventure Club has planned three outdoor activities this month. ", "target": true},
+        {"id": "2", "text": "Its newest members are Ada and Kerem. ", "target": false},
+        {"id": "3", "text": "Ada has already tried hiking and horse riding, but she has never climbed a rock wall. ", "target": true},
+        {"id": "4", "text": "Kerem went camping with his cousins last summer. ", "target": true},
+        {"id": "5", "text": "They stayed beside a quiet lake for two nights. ", "target": false},
+        {"id": "6", "text": "Today, the club members have just reached a forest campsite. ", "target": true},
+        {"id": "7", "text": "Their instructor has shown them how to put up a tent safely. ", "target": true},
+        {"id": "8", "text": "Ada and Kerem have finished their tent, but they haven't cooked lunch yet. ", "target": true},
+        {"id": "9", "text": "The food is in a blue bag near the picnic table. ", "target": false},
+        {"id": "10", "text": "After lunch, the group will look for animal tracks with their instructor. ", "target": false}
+      ],
+      "questions": [
+        {
+          "id": "r1",
+          "prompt": "Which activity has Ada never tried?",
+          "options": ["Rock climbing", "Hiking", "Horse riding"],
+          "answer": "Rock climbing",
+          "explanation": "The third sentence says that she has never climbed a rock wall."
+        },
+        {
+          "id": "r2",
+          "prompt": "When did Kerem go camping with his cousins?",
+          "options": ["Last summer", "This morning", "Next month"],
+          "answer": "Last summer",
+          "explanation": "The text gives a specific finished past time: last summer."
+        },
+        {
+          "id": "r3",
+          "prompt": "Where are the club members now?",
+          "options": ["At a forest campsite", "Beside Kerem's home", "At a riding school"],
+          "answer": "At a forest campsite",
+          "explanation": "They have just reached a forest campsite, so that is their current location."
+        },
+        {
+          "id": "r4",
+          "prompt": "What has the instructor taught them?",
+          "options": ["How to put up a tent safely", "How to ride a horse", "How to build a bridge"],
+          "answer": "How to put up a tent safely",
+          "explanation": "The instructor has shown the group how to put up a tent."
+        },
+        {
+          "id": "r5",
+          "prompt": "What have Ada and Kerem not done yet?",
+          "options": ["They haven't cooked lunch", "They haven't reached the campsite", "They haven't finished their tent"],
+          "answer": "They haven't cooked lunch",
+          "explanation": "The text says that the tent is finished but lunch is still not ready."
+        }
+      ],
+      "extra": {
+        "title": "A First Raft-Building Day",
+        "instructions": "Zaman ifadelerine ve eylemlerin şu anki sonucuna dikkat ederek oku.",
+        "paragraphs": [
+          "Mina has always wanted to build a raft. She has watched several safety videos, and she has already learned the names of the basic tools. This week, her outdoor club has organised a practice day beside a shallow training pool.",
+          "The group arrived at nine o'clock this morning. Their instructor checked every life jacket before the activity began. Mina and her partner used light wooden poles and strong rope. At first, one knot came loose, but they tied it again with the instructor's help.",
+          "They have just completed their raft, and it is now floating safely in the pool. Mina hasn't taken it across the pool yet because another team is using the practice area. She feels proud because she has turned her plan into a real result."
+        ],
+        "questions": [
+          {
+            "id": "er1",
+            "prompt": "What has Mina done before the practice day?",
+            "options": ["She has watched safety videos", "She has crossed the pool", "She has ridden a horse"],
+            "answer": "She has watched safety videos",
+            "explanation": "The first paragraph describes her preparation before the event."
+          },
+          {
+            "id": "er2",
+            "prompt": "What time did the group arrive?",
+            "options": ["At nine o'clock", "At noon", "At seven o'clock"],
+            "answer": "At nine o'clock",
+            "explanation": "A specific finished time is stated in the second paragraph."
+          },
+          {
+            "id": "er3",
+            "prompt": "What problem happened while they were building?",
+            "options": ["A knot came loose", "A pole disappeared", "The pool closed"],
+            "answer": "A knot came loose",
+            "explanation": "They had to tie the loose knot again."
+          },
+          {
+            "id": "er4",
+            "prompt": "What have Mina and her partner just completed?",
+            "options": ["Their raft", "A safety video", "A horse-riding lesson"],
+            "answer": "Their raft",
+            "explanation": "The completed raft is the new result described in the final paragraph."
+          },
+          {
+            "id": "er5",
+            "prompt": "Why hasn't Mina crossed the pool yet?",
+            "options": ["Another team is using the area", "She forgot her life jacket", "The raft is not finished"],
+            "answer": "Another team is using the area",
+            "explanation": "The area is temporarily occupied, so crossing is still pending."
+          }
+        ]
+      }
+    },
+    "sort": [
+      {
+        "text": "I have tried horse riding.",
+        "type": "experience",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "No finished time is given, so the sentence reports a life experience."
+      },
+      {
+        "text": "We have just reached the campsite.",
+        "type": "recent result",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Just shows a very recent action with a result now."
+      },
+      {
+        "text": "Kerem went hiking last Sunday.",
+        "type": "specific past",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Last Sunday is a finished, specific past time."
+      },
+      {
+        "text": "Put up the tent on flat ground.",
+        "type": "outdoor action",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Put up the tent names a practical campsite action."
+      },
+      {
+        "text": "Ada has never seen a deer in the wild.",
+        "type": "experience",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Never describes an experience at no stated time."
+      },
+      {
+        "text": "The team has already built its raft.",
+        "type": "recent result",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Already shows the raft was completed earlier than expected."
+      },
+      {
+        "text": "We cooked over an open fire yesterday.",
+        "type": "specific past",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Yesterday requires the past simple for a finished event."
+      },
+      {
+        "text": "Follow the marked path during the hike.",
+        "type": "outdoor action",
+        "choices": ["experience", "recent result", "specific past", "outdoor action"],
+        "explanation": "Following a marked path is a practical hiking action."
+      }
+    ],
+    "order": [
+      {
+        "parts": ["Ada", "has already", "put up", "her tent"],
+        "answer": "Ada has already put up her tent",
+        "hint": "Already, has ile üçüncü hâlin arasına gelir.",
+        "explanation": "Present perfect uses has + already + past participle for an early completed result."
+      },
+      {
+        "parts": ["Have", "you ever", "ridden", "a horse"],
+        "answer": "Have you ever ridden a horse",
+        "hint": "Deneyim sorusunda Have ile başla.",
+        "explanation": "The experience question uses Have + subject + ever + past participle."
+      },
+      {
+        "parts": ["We", "haven't cooked", "lunch", "yet"],
+        "answer": "We haven't cooked lunch yet",
+        "hint": "Yet olumsuz cümlenin sonunda gelir.",
+        "explanation": "Haven't + past participle shows an unfinished action, and yet goes at the end."
+      },
+      {
+        "parts": ["Kerem", "went camping", "with his cousins", "last summer"],
+        "answer": "Kerem went camping with his cousins last summer",
+        "hint": "Belirli geçmiş zamanı cümlenin sonuna yerleştir.",
+        "explanation": "Last summer is a finished time, so went is past simple."
+      },
+      {
+        "parts": ["The group", "has just", "reached", "the campsite"],
+        "answer": "The group has just reached the campsite",
+        "hint": "Just, has ile üçüncü hâlin arasına gelir.",
+        "explanation": "Has just reached reports a very recent completed arrival."
+      },
+      {
+        "parts": ["Has", "Mina", "finished", "the raft yet"],
+        "answer": "Has Mina finished the raft yet",
+        "hint": "Soru Has ile başlar; yet sonda kalır.",
+        "explanation": "The present perfect question asks whether an expected task is complete yet."
+      }
+    ],
+    "quizzes": {
+      "1. Present Perfect Form": [
+        {
+          "id": "f1",
+          "prompt": "Ada ___ a horse three times.",
+          "options": ["has ridden", "have rode", "has ride"],
+          "answer": "has ridden",
+          "explanation": "Ada is singular, so use has + the past participle ridden."
+        },
+        {
+          "id": "f2",
+          "prompt": "We ___ a raft before.",
+          "options": ["have built", "has build", "have builded"],
+          "answer": "have built",
+          "explanation": "We takes have, and the past participle of build is built."
+        },
+        {
+          "id": "f3",
+          "prompt": "Kerem ___ a wild deer.",
+          "options": ["has never seen", "have never saw", "has never see"],
+          "answer": "has never seen",
+          "explanation": "Kerem takes has, and seen is the past participle of see."
+        },
+        {
+          "id": "f4",
+          "prompt": "___ you ever ___ in a tent?",
+          "options": ["Have / slept", "Has / sleep", "Did / slept"],
+          "answer": "Have / slept",
+          "explanation": "An experience question uses Have + subject + past participle slept."
+        },
+        {
+          "id": "f5",
+          "prompt": "Mina ___ her life jacket.",
+          "options": ["hasn't put on", "haven't putted on", "hasn't wore"],
+          "answer": "hasn't put on",
+          "explanation": "Mina takes hasn't, and put remains put in the past participle."
+        },
+        {
+          "id": "f6",
+          "prompt": "The students ___ the marked path.",
+          "options": ["have followed", "has follow", "have follows"],
+          "answer": "have followed",
+          "explanation": "The plural subject takes have + followed."
+        }
+      ],
+      "2. Present Perfect or Past Simple": [
+        {
+          "id": "t1",
+          "prompt": "I ___ rock climbing twice, but I want to try it again.",
+          "options": ["have tried", "tried yesterday", "has tried"],
+          "answer": "have tried",
+          "explanation": "The sentence counts experience without giving a finished time."
+        },
+        {
+          "id": "t2",
+          "prompt": "We ___ beside the lake last weekend.",
+          "options": ["camped", "have camped", "has camped"],
+          "answer": "camped",
+          "explanation": "Last weekend is a specific finished time, so use past simple."
+        },
+        {
+          "id": "t3",
+          "prompt": "Ece ___ two outdoor activities this week.",
+          "options": ["has joined", "joined last year", "have joined"],
+          "answer": "has joined",
+          "explanation": "This week is still in progress, so present perfect connects the actions to now."
+        },
+        {
+          "id": "t4",
+          "prompt": "Arda ___ his first raft in 2025.",
+          "options": ["built", "has built", "have built"],
+          "answer": "built",
+          "explanation": "In 2025 identifies a completed past period, so use past simple."
+        },
+        {
+          "id": "t5",
+          "prompt": "Have you ever gone hiking? — Yes, I ___ in the mountains last April.",
+          "options": ["went", "have gone", "has gone"],
+          "answer": "went",
+          "explanation": "The follow-up gives last April, so the detail needs past simple."
+        },
+        {
+          "id": "t6",
+          "prompt": "Our group ___ the campsite, so we can start lunch now.",
+          "options": ["has reached", "reached last year", "have reach"],
+          "answer": "has reached",
+          "explanation": "The completed arrival has a present result: the group can start lunch."
+        }
+      ],
+      "3. Just, Already and Yet": [
+        {
+          "id": "j1",
+          "prompt": "We arrived a minute ago. We have ___ reached the campsite.",
+          "options": ["just", "yet", "last"],
+          "answer": "just",
+          "explanation": "Just shows that the arrival happened very recently."
+        },
+        {
+          "id": "j2",
+          "prompt": "Ada finished her tent earlier than expected. She has ___ put it up.",
+          "options": ["already", "yet", "yesterday"],
+          "answer": "already",
+          "explanation": "Already shows that the expected task finished early."
+        },
+        {
+          "id": "j3",
+          "prompt": "We are still waiting for lunch. We haven't cooked it ___.",
+          "options": ["yet", "already", "last night"],
+          "answer": "yet",
+          "explanation": "Yet goes at the end of a negative sentence for a pending action."
+        },
+        {
+          "id": "j4",
+          "prompt": "Has Mina packed the rope ___?",
+          "options": ["yet", "justly", "ago"],
+          "answer": "yet",
+          "explanation": "Yet is used at the end of a question about an expected action."
+        },
+        {
+          "id": "j5",
+          "prompt": "The instructor has ___ checked every life jacket, so the group can begin.",
+          "options": ["already", "yet", "last"],
+          "answer": "already",
+          "explanation": "Already shows the safety check is complete before the next action."
+        },
+        {
+          "id": "j6",
+          "prompt": "Kerem has ___ found the missing torch; it is in his hand now.",
+          "options": ["just", "yet", "tomorrow"],
+          "answer": "just",
+          "explanation": "Just links the very recent discovery to the result now."
+        }
+      ],
+      "4. Outdoor Vocabulary": [
+        {
+          "id": "v1",
+          "prompt": "You need a safe place to sleep at a campsite. What should you do first?",
+          "options": ["Put up a tent", "Build a raft", "Ride a horse"],
+          "answer": "Put up a tent",
+          "explanation": "Putting up a tent creates shelter for sleeping."
+        },
+        {
+          "id": "v2",
+          "prompt": "The group crosses a training pool on tied wooden poles. What have they built?",
+          "options": ["A raft", "A campfire", "A climbing wall"],
+          "answer": "A raft",
+          "explanation": "A raft is a flat floating structure made to travel on water."
+        },
+        {
+          "id": "v3",
+          "prompt": "You walk for several hours along a marked mountain path. Which activity is this?",
+          "options": ["Hiking", "Camping", "Rafting"],
+          "answer": "Hiking",
+          "explanation": "Hiking means taking a long walk, usually in the countryside."
+        },
+        {
+          "id": "v4",
+          "prompt": "Mina uses a harness and moves up a steep stone surface. What is she doing?",
+          "options": ["Rock climbing", "Horse riding", "Cooking"],
+          "answer": "Rock climbing",
+          "explanation": "A harness and steep stone surface are used in rock climbing."
+        },
+        {
+          "id": "v5",
+          "prompt": "The instructor tells the group not to approach deer or foxes. What are these?",
+          "options": ["Wild animals", "Farm tools", "Water sports"],
+          "answer": "Wild animals",
+          "explanation": "Deer and foxes live freely rather than as pets."
+        },
+        {
+          "id": "v6",
+          "prompt": "The campers heat soup above a controlled campfire. What are they doing?",
+          "options": ["Cooking over an open fire", "Building a raft", "Putting up a tent"],
+          "answer": "Cooking over an open fire",
+          "explanation": "The food is heated directly above an outdoor flame."
+        }
+      ]
+    },
+    "exam": {
+      "title": "Present Perfect Exam Preparation",
+      "intro": "Bu prova kelime anlamını, metin kanıtını, fiil biçimlerini, cümle bağlantılarını, kelime listesini ve hata düzeltmeyi birlikte çalıştırır.",
+      "formats": [
+        {
+          "id": "highlighted-outdoor-vocabulary",
+          "type": "written-answer",
+          "kicker": "Outdoor vocabulary",
+          "title": "Vurgulanan kelimeyi anlamıyla eşleştir",
+          "instructions": "Metindeki beş sarı kelime veya ifadeden doğru olanı açıklamanın yanına yaz.",
+          "passage": [
+            {
+              "parts": [
+                {"text": "The club has just reached its "},
+                {"text": "campsite", "highlight": true},
+                {"text": ". First, the members will "},
+                {"text": "put up", "highlight": true},
+                {"text": " their tents. Tomorrow, they will go "},
+                {"text": "hiking", "highlight": true},
+                {"text": " on a marked path and look for "},
+                {"text": "wild", "highlight": true},
+                {"text": " animals from a safe distance. In the afternoon, they will use rope and wooden poles to build a "},
+                {"text": "raft", "highlight": true},
+                {"text": "."}
+              ]
+            }
+          ],
+          "items": [
+            {"id": "ev1", "prompt": "a place where people stay outdoors in tents", "answer": "campsite", "explanation": "The club has reached the outdoor place where it will stay."},
+            {"id": "ev2", "prompt": "raise and prepare something such as a tent for use", "answer": "put up", "explanation": "The members need to prepare their tents before sleeping."},
+            {"id": "ev3", "prompt": "taking a long walk in the countryside", "answer": "hiking", "explanation": "The marked path is used for a long outdoor walk."},
+            {"id": "ev4", "prompt": "living freely in nature rather than as pets", "answer": "wild", "explanation": "The animals are observed in their natural environment."},
+            {"id": "ev5", "prompt": "a flat structure that floats on water", "answer": "raft", "explanation": "Rope and wooden poles can be joined to make a floating raft."}
+          ]
+        },
+        {
+          "id": "open-adventure-reading",
+          "type": "open-ended",
+          "kicker": "Club update · Open response",
+          "title": "Metni kanıtla cevapla",
+          "instructions": "Her cevabı metindeki ayrıntıya göre yaz. Model cevap olası doğru cevaplardan biridir.",
+          "passage": [
+            "The Green Path Club has organised outdoor weekends for two years. Its members have tried hiking, camping and horse riding. They have never gone rock climbing together because they have waited for a qualified instructor.",
+            "Last Saturday, the club visited Pine Valley. The members arrived at eight o'clock and put up four tents beside the activity field. Their instructor showed them how to check a harness and helmet before climbing. Everyone completed the safety practice, but only six members climbed the beginner wall.",
+            "The club has just shared photographs from the day. It has already planned another visit, but it hasn't chosen the date yet. Before the next trip, every member must complete a short safety checklist at home."
+          ],
+          "items": [
+            {"id": "eo1", "prompt": "Which outdoor activities have the members tried?", "answer": "They have tried hiking, camping and horse riding.", "explanation": "The first paragraph lists the club's experiences."},
+            {"id": "eo2", "prompt": "Why had the club not gone rock climbing together before?", "answer": "They had waited for a qualified instructor.", "explanation": "The club needed a qualified person to make the activity safe."},
+            {"id": "eo3", "prompt": "When did the members visit Pine Valley?", "answer": "They visited Pine Valley last Saturday.", "explanation": "Last Saturday is the specific past time stated in the second paragraph."},
+            {"id": "eo4", "prompt": "What did every member complete at Pine Valley?", "answer": "Every member completed the safety practice.", "explanation": "Although only six climbed, everyone did the safety practice."},
+            {"id": "eo5", "prompt": "What has the club not decided yet?", "answer": "It has not chosen the date of the next visit.", "explanation": "The visit is planned, but its date is still pending."}
+          ]
+        },
+        {
+          "id": "present-perfect-verb-gaps",
+          "type": "written-answer",
+          "kicker": "Verb forms in context",
+          "title": "Boşluğa doğru fiil biçimini yaz",
+          "instructions": "Bağlama göre present perfect veya past simple biçimini yaz.",
+          "items": [
+            {"id": "eg1", "prompt": "Mina ___ a horse twice. (ride)", "answer": "has ridden", "explanation": "No finished time is given, so the experience uses has + ridden."},
+            {"id": "eg2", "prompt": "We ___ our tent a minute ago. (just / finish)", "answer": "have just finished", "explanation": "Just goes between have and the past participle for a very recent result."},
+            {"id": "eg3", "prompt": "Arda ___ a raft last summer. (build)", "answer": "built", "explanation": "Last summer is a finished time, so use the past simple built."},
+            {"id": "eg4", "prompt": "The group ___ the campsite yet. (not reach)", "answer": "hasn't reached", "explanation": "The singular group takes hasn't + reached, with yet showing the action is pending."},
+            {"id": "eg5", "prompt": "___ you ever ___ a wild fox? (see)", "answer": "Have you ever seen", "explanation": "An experience question uses Have + subject + ever + past participle seen."},
+            {"id": "eg6", "prompt": "Ada ___ hiking three times this week. (go)", "answer": "has gone", "explanation": "This week is still in progress, so use has + gone."}
+          ]
+        },
+        {
+          "id": "adventure-matching",
+          "type": "match-halves",
+          "kicker": "Meaningful sentence links",
+          "title": "Cümlelerin iki yarısını eşleştir",
+          "instructions": "Zaman ifadesi ve bağlama göre her başlangıcı tek doğal sonla eşleştir.",
+          "options": [
+            {"id": "em-a", "text": "ridden a horse?"},
+            {"id": "em-b", "text": "put up the tent, so it is ready."},
+            {"id": "em-c", "text": "reached the lake yet."},
+            {"id": "em-d", "text": "camping with her family last June."},
+            {"id": "em-e", "text": "completed the safety check a moment ago."},
+            {"id": "em-f", "text": "seen a bear in the wild."}
+          ],
+          "items": [
+            {"id": "em1", "prompt": "Have you ever", "answer": "em-a", "answerText": "ridden a horse?", "explanation": "The experience question needs the past participle ridden."},
+            {"id": "em2", "prompt": "Kerem has already", "answer": "em-b", "answerText": "put up the tent, so it is ready.", "explanation": "Already describes the completed tent with a result now."},
+            {"id": "em3", "prompt": "The hikers haven't", "answer": "em-c", "answerText": "reached the lake yet.", "explanation": "Haven't and yet show that the expected arrival is still pending."},
+            {"id": "em4", "prompt": "Mina went", "answer": "em-d", "answerText": "camping with her family last June.", "explanation": "Last June is a specific past time, so went is correct."},
+            {"id": "em5", "prompt": "The instructor has just", "answer": "em-e", "answerText": "completed the safety check a moment ago.", "explanation": "Has just completed reports a very recent action."},
+            {"id": "em6", "prompt": "Ada has never", "answer": "em-f", "answerText": "seen a bear in the wild.", "explanation": "Never + seen describes an experience that has not happened."}
+          ]
+        },
+        {
+          "id": "campsite-word-list",
+          "type": "written-answer",
+          "kicker": "A campsite update",
+          "title": "Kelime listesinden metni tamamla",
+          "instructions": "Her kelime veya ifadeyi bir kez kullan. Listede bir fazla seçenek var.",
+          "wordBank": ["already", "yet", "has packed", "went", "have seen", "put up", "raft"],
+          "items": [
+            {"id": "ec1", "prompt": "Ada ___ her waterproof jacket for the trip.", "answer": "has packed", "explanation": "Has packed describes a completed preparation with a result now."},
+            {"id": "ec2", "prompt": "Kerem has ___ checked the map, so we can leave early.", "answer": "already", "explanation": "Already shows the check finished before it was expected."},
+            {"id": "ec3", "prompt": "The group hasn't chosen a campsite ___.", "answer": "yet", "explanation": "Yet goes at the end of a negative sentence for a pending decision."},
+            {"id": "ec4", "prompt": "We ___ three deer on our outdoor trips.", "answer": "have seen", "explanation": "No finished time is given, so the experience uses have seen."},
+            {"id": "ec5", "prompt": "Last Sunday, the club ___ hiking beside the river.", "answer": "went", "explanation": "Last Sunday is a finished past time, so use went."},
+            {"id": "ec6", "prompt": "At the campsite, the members will ___ their tents before lunch.", "answer": "put up", "explanation": "Put up means raise and prepare the tents for use."}
+          ]
+        },
+        {
+          "id": "correct-present-perfect-mistakes",
+          "type": "written-answer",
+          "kicker": "Present perfect and time",
+          "title": "Cümledeki hatayı düzelt",
+          "instructions": "Her cümleyi bağlama uygun ve dilbilgisel olarak doğru biçimde yeniden yaz.",
+          "items": [
+            {"id": "ee1", "prompt": "Ada have ridden a horse twice.", "answer": "Ada has ridden a horse twice", "explanation": "Ada is singular, so present perfect begins with has."},
+            {"id": "ee2", "prompt": "We have saw two deer this week.", "answer": "We have seen two deer this week", "explanation": "Present perfect needs the past participle seen, not the past form saw."},
+            {"id": "ee3", "prompt": "Kerem has already putted up his tent.", "answer": "Kerem has already put up his tent", "explanation": "The verb put keeps the same form in the past participle."},
+            {"id": "ee4", "prompt": "The hikers haven't yet reached the lake yet.", "answer": "The hikers haven't reached the lake yet", "explanation": "Yet is needed only once and normally comes at the end."},
+            {"id": "ee5", "prompt": "I have gone camping last weekend.", "answer": "I went camping last weekend", "explanation": "Last weekend is a finished past time, so use past simple went."},
+            {"id": "ee6", "prompt": "Has Mina ever build a raft?", "answer": "Has Mina ever built a raft", "explanation": "After has, use the past participle built."},
+            {"id": "ee7", "prompt": "We just have finished the safety check.", "answer": "We have just finished the safety check", "explanation": "Just normally goes between have and the past participle."
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
